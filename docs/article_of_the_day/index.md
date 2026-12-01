@@ -1,10 +1,10 @@
 ---
-title: "Article of the Day | 30 Nov 2026"
-description: "Today's top pick: 🧱 QAOA vs ADAPT-QAOA: Building Quantum Circuits Like LEGO. Plus 8 more curated long-reads across AI & Data · Product · Programming."
-date: 2026-11-30
+title: "Article of the Day | 1 Dec 2026"
+description: "Today's top pick: TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU. Plus 8 more curated long-reads across AI & Data · Product · Programming."
+date: 2026-12-01
 ---
 
-# Top Articles of the Day | 30-Nov-2026
+# Top Articles of the Day | 01-Dec-2026
 
 Read the best articles of today, from around the globe, curated at one place for you!
 
@@ -16,272 +16,274 @@ Read the best articles of today, from around the globe, curated at one place for
 
 ## AI & Data { #ai-data }
 
-<div class="aotd-card" id="mrzaizai2k-qaoa-adapt-qaoa">
+<div class="aotd-card" id="gde-tpu-agent-suite">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/mrzaizai2k/qaoa-vs-adapt-qaoa-building-quantum-circuits-like-lego-519d" target="_blank" rel="noopener">
-    🧱 QAOA vs ADAPT-QAOA: Building Quantum Circuits Like LEGO
+  <a class="aotd-title" href="https://dev.to/gde/tpu-agent-suite-onboard-profile-and-tune-pytorch-on-cloud-tpu-49ih" target="_blank" rel="noopener">
+    TPU Agent Suite: Onboard, Profile and Tune PyTorch on Cloud TPU
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">5 min read</span>
-    <span class="aotd-badge">5 reactions</span>
+    <span class="aotd-badge">36 min read</span>
+    <span class="aotd-badge">17 reactions</span>
   </div>
-  <p class="aotd-summary">In Part 1, we met Max-Cut — split a graph into two teams and cut as many edges as possible.  Today we...</p>
+  <p class="aotd-summary">Make it run, make it fast: how tpu-agent-suite 0.7.0 routes onboarding, XProf triage and Pallas...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23mrzaizai2k-qaoa-adapt-qaoa&summary=Today%27s%20read%20@%20%22%F0%9F%A7%B1%20QAOA%20vs%20ADAPT-QAOA%3A%20Building%20Quantum%20Circuits%20Like%20LEGO%22%3A%20In%20Part%201%2C%20we%20met%20Max-Cut%20%E2%80%94%20split%20a%20graph%20into%20two%20teams%20and%20cut%20as%20many%20edges%20as%20possible.%20%20Today%20we..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-tpu-agent-suite&summary=Today%27s%20read%20@%20%22TPU%20Agent%20Suite%3A%20Onboard%2C%20Profile%20and%20Tune%20PyTorch%20on%20Cloud%20TPU%22%3A%20Make%20it%20run%2C%20make%20it%20fast%3A%20how%20tpu-agent-suite%200.7.0%20routes%20onboarding%2C%20XProf%20triage%20and%20Pallas..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22%F0%9F%A7%B1%20QAOA%20vs%20ADAPT-QAOA%3A%20Building%20Quantum%20Circuits%20Like%20LEGO%22%3A%20In%20Part%201%2C%20we%20met%20Max-Cut%20%E2%80%94%20split%20a%20graph%20into%20two%20teams%20and%20cut%20as%20many%20edges%20as%20possible.%20%20Today%20we...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23mrzaizai2k-qaoa-adapt-qaoa"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22TPU%20Agent%20Suite%3A%20Onboard%2C%20Profile%20and%20Tune%20PyTorch%20on%20Cloud%20TPU%22%3A%20Make%20it%20run%2C%20make%20it%20fast%3A%20how%20tpu-agent-suite%200.7.0%20routes%20onboarding%2C%20XProf%20triage%20and%20Pallas...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-tpu-agent-suite"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22%F0%9F%A7%B1%20QAOA%20vs%20ADAPT-QAOA%3A%20Building%20Quantum%20Circuits%20Like%20LEGO%22%3A%20In%20Part%201%2C%20we%20met%20Max-Cut%20%E2%80%94%20split%20a%20graph%20into%20two%20teams%20and%20cut%20as%20many%20edges%20as%20possible.%20%20Today%20we...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23mrzaizai2k-qaoa-adapt-qaoa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22TPU%20Agent%20Suite%3A%20Onboard%2C%20Profile%20and%20Tune%20PyTorch%20on%20Cloud%20TPU%22%3A%20Make%20it%20run%2C%20make%20it%20fast%3A%20how%20tpu-agent-suite%200.7.0%20routes%20onboarding%2C%20XProf%20triage%20and%20Pallas...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-tpu-agent-suite"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#mrzaizai2k-qaoa-adapt-qaoa').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#gde-tpu-agent-suite').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="aws-builders-baked-data">
+<div class="aotd-card" id="anis_meziani_52aab42304a8-how-made-workflow">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/aws-builders/baked-by-data-how-a-tiny-bakery-predicts-tomorrow-with-aws-gpo" target="_blank" rel="noopener">
-    Baked by Data: How a Tiny Bakery Predicts Tomorrow with AWS
+  <a class="aotd-title" href="https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i" target="_blank" rel="noopener">
+    How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">6 reactions</span>
+    <span class="aotd-badge">12 min read</span>
+    <span class="aotd-badge">17 reactions</span>
   </div>
-  <p class="aotd-summary">The problem   Picture a small neighbourhood bakery with about a dozen products: sourdough,...</p>
+  <p class="aotd-summary">3,500 supplier emails a week, 800 order acknowledgements checked line by line against an on-prem ERP. The LLMs were slow, expensive, and couldn&#x27;t say when they were unsure. What we replaced them with, the problems we hit, and the numbers.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23aws-builders-baked-data&summary=Today%27s%20read%20@%20%22Baked%20by%20Data%3A%20How%20a%20Tiny%20Bakery%20Predicts%20Tomorrow%20with%20AWS%22%3A%20The%20problem%20%20%20Picture%20a%20small%20neighbourhood%20bakery%20with%20about%20a%20dozen%20products%3A%20sourdough%2C..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23anis_meziani_52aab42304a8-how-made-workflow&summary=Today%27s%20read%20@%20%22How%20we%20made%20an%20AI%20workflow%20100x%20cheaper%20and%2027%25%20faster%3A%20we%20stopped%20asking%20an%20LLM%20to%20decide%22%3A%203%2C500%20supplier%20emails%20a%20week%2C%20800%20order%20acknowledgements%20checked%20line%20by%20line%20against%20an%20on-prem%20ERP.%20The%20LLMs%20were%20slow%2C%20expensive%2C%20and%20couldn%27t%20say%20when%20they%20were%20unsure.%20What%20we%20replaced%20them%20with%2C%20the%20problems%20we%20hit%2C%20and%20the%20numbers."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Baked%20by%20Data%3A%20How%20a%20Tiny%20Bakery%20Predicts%20Tomorrow%20with%20AWS%22%3A%20The%20problem%20%20%20Picture%20a%20small%20neighbourhood%20bakery%20with%20about%20a%20dozen%20products%3A%20sourdough%2C...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23aws-builders-baked-data"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22How%20we%20made%20an%20AI%20workflow%20100x%20cheaper%20and%2027%25%20faster%3A%20we%20stopped%20asking%20an%20LLM%20to%20decide%22%3A%203%2C500%20supplier%20emails%20a%20week%2C%20800%20order%20acknowledgements%20checked%20line%20by%20line%20against%20an%20on-prem%20ERP.%20The%20LLMs%20were%20slow%2C%20expensive%2C%20and%20couldn%27t%20say%20when%20they%20were%20unsure.%20What%20we%20replaced%20them%20with%2C%20the%20problems%20we%20hit%2C%20and%20the%20numbers.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23anis_meziani_52aab42304a8-how-made-workflow"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Baked%20by%20Data%3A%20How%20a%20Tiny%20Bakery%20Predicts%20Tomorrow%20with%20AWS%22%3A%20The%20problem%20%20%20Picture%20a%20small%20neighbourhood%20bakery%20with%20about%20a%20dozen%20products%3A%20sourdough%2C...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23aws-builders-baked-data"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22How%20we%20made%20an%20AI%20workflow%20100x%20cheaper%20and%2027%25%20faster%3A%20we%20stopped%20asking%20an%20LLM%20to%20decide%22%3A%203%2C500%20supplier%20emails%20a%20week%2C%20800%20order%20acknowledgements%20checked%20line%20by%20line%20against%20an%20on-prem%20ERP.%20The%20LLMs%20were%20slow%2C%20expensive%2C%20and%20couldn%27t%20say%20when%20they%20were%20unsure.%20What%20we%20replaced%20them%20with%2C%20the%20problems%20we%20hit%2C%20and%20the%20numbers.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23anis_meziani_52aab42304a8-how-made-workflow"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#aws-builders-baked-data').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#anis_meziani_52aab42304a8-how-made-workflow').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="sumama-jameel-hugging-face">
+<div class="aotd-card" id="gde-vllm-and-sglang">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/sumama-jameel/hugging-face-banned-me-twice-4dpk" target="_blank" rel="noopener">
-    Hugging Face Banned Me Twice.
+  <a class="aotd-title" href="https://dev.to/gde/vllm-and-sglang-on-tpu-production-serving-with-llm-d-10-57li" target="_blank" rel="noopener">
+    vLLM and SGLang on TPU: Production Serving with llm-d 1.0
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">6 reactions</span>
+    <span class="aotd-badge">29 min read</span>
+    <span class="aotd-badge">14 reactions</span>
   </div>
-  <p class="aotd-summary">If you tried to pull MegaBit-trajectories off Hugging Face this week and got nothing, that is not...</p>
+  <p class="aotd-summary">Multi-chip parallelism, KV layouts, speculative decoding and disaggregated KV transfer with...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23sumama-jameel-hugging-face&summary=Today%27s%20read%20@%20%22Hugging%20Face%20Banned%20Me%20Twice.%22%3A%20If%20you%20tried%20to%20pull%20MegaBit-trajectories%20off%20Hugging%20Face%20this%20week%20and%20got%20nothing%2C%20that%20is%20not..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-vllm-and-sglang&summary=Today%27s%20read%20@%20%22vLLM%20and%20SGLang%20on%20TPU%3A%20Production%20Serving%20with%20llm-d%201.0%22%3A%20Multi-chip%20parallelism%2C%20KV%20layouts%2C%20speculative%20decoding%20and%20disaggregated%20KV%20transfer%20with..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Hugging%20Face%20Banned%20Me%20Twice.%22%3A%20If%20you%20tried%20to%20pull%20MegaBit-trajectories%20off%20Hugging%20Face%20this%20week%20and%20got%20nothing%2C%20that%20is%20not...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23sumama-jameel-hugging-face"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22vLLM%20and%20SGLang%20on%20TPU%3A%20Production%20Serving%20with%20llm-d%201.0%22%3A%20Multi-chip%20parallelism%2C%20KV%20layouts%2C%20speculative%20decoding%20and%20disaggregated%20KV%20transfer%20with...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-vllm-and-sglang"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Hugging%20Face%20Banned%20Me%20Twice.%22%3A%20If%20you%20tried%20to%20pull%20MegaBit-trajectories%20off%20Hugging%20Face%20this%20week%20and%20got%20nothing%2C%20that%20is%20not...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23sumama-jameel-hugging-face"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22vLLM%20and%20SGLang%20on%20TPU%3A%20Production%20Serving%20with%20llm-d%201.0%22%3A%20Multi-chip%20parallelism%2C%20KV%20layouts%2C%20speculative%20decoding%20and%20disaggregated%20KV%20transfer%20with...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23gde-vllm-and-sglang"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#sumama-jameel-hugging-face').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#gde-vllm-and-sglang').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Product { #product }
 
-<div class="aotd-card" id="zenika-diagram-code-graphviz">
+<div class="aotd-card" id="thethirdcup-the-third-cup">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4" target="_blank" rel="noopener">
-    📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals
+  <a class="aotd-title" href="https://dev.to/thethirdcup/the-third-cup-where-do-i-go-from-here-2p3d" target="_blank" rel="noopener">
+    The Third Cup: Where Do I Go From Here?
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">11 min read</span>
-    <span class="aotd-badge">5 reactions</span>
+    <span class="aotd-badge">8 min read</span>
+    <span class="aotd-badge">46 reactions</span>
   </div>
-  <p class="aotd-summary">Need a diagram that looks like the real thing? Graphviz HTML labels get you there.</p>
+  <p class="aotd-summary">Before finding my place, I wasn&#x27;t even sure where I was heading next.  ☕ A little story before the...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23zenika-diagram-code-graphviz&summary=Today%27s%20read%20@%20%22%F0%9F%93%90%20Diagram-as-Code%3A%20Graphviz%20HTML%20Labels%20to%20Match%20Existing%20Visuals%22%3A%20Need%20a%20diagram%20that%20looks%20like%20the%20real%20thing%3F%20Graphviz%20HTML%20labels%20get%20you%20there."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23thethirdcup-the-third-cup&summary=Today%27s%20read%20@%20%22The%20Third%20Cup%3A%20Where%20Do%20I%20Go%20From%20Here%3F%22%3A%20Before%20finding%20my%20place%2C%20I%20wasn%27t%20even%20sure%20where%20I%20was%20heading%20next.%20%20%E2%98%95%20A%20little%20story%20before%20the..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22%F0%9F%93%90%20Diagram-as-Code%3A%20Graphviz%20HTML%20Labels%20to%20Match%20Existing%20Visuals%22%3A%20Need%20a%20diagram%20that%20looks%20like%20the%20real%20thing%3F%20Graphviz%20HTML%20labels%20get%20you%20there.&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23zenika-diagram-code-graphviz"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22The%20Third%20Cup%3A%20Where%20Do%20I%20Go%20From%20Here%3F%22%3A%20Before%20finding%20my%20place%2C%20I%20wasn%27t%20even%20sure%20where%20I%20was%20heading%20next.%20%20%E2%98%95%20A%20little%20story%20before%20the...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23thethirdcup-the-third-cup"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22%F0%9F%93%90%20Diagram-as-Code%3A%20Graphviz%20HTML%20Labels%20to%20Match%20Existing%20Visuals%22%3A%20Need%20a%20diagram%20that%20looks%20like%20the%20real%20thing%3F%20Graphviz%20HTML%20labels%20get%20you%20there.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23zenika-diagram-code-graphviz"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22The%20Third%20Cup%3A%20Where%20Do%20I%20Go%20From%20Here%3F%22%3A%20Before%20finding%20my%20place%2C%20I%20wasn%27t%20even%20sure%20where%20I%20was%20heading%20next.%20%20%E2%98%95%20A%20little%20story%20before%20the...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23thethirdcup-the-third-cup"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#zenika-diagram-code-graphviz').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#thethirdcup-the-third-cup').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="playfulprogramming-why-switched-from">
+<div class="aotd-card" id="hiper2d-what-when-users">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/playfulprogramming/why-i-switched-from-linux-mint-to-debian-13-4lh0" target="_blank" rel="noopener">
-    Why I Switched from Linux Mint to Debian 13 🐧
+  <a class="aotd-title" href="https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2" target="_blank" rel="noopener">
+    What to do when users create multiple accounts to abuse your AI
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">6 min read</span>
-    <span class="aotd-badge">5 reactions</span>
+    <span class="aotd-badge">10 min read</span>
+    <span class="aotd-badge">40 reactions</span>
   </div>
-  <p class="aotd-summary">Overview   There comes a point in every Linux journey where the distro that taught you...</p>
+  <p class="aotd-summary">Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23playfulprogramming-why-switched-from&summary=Today%27s%20read%20@%20%22Why%20I%20Switched%20from%20Linux%20Mint%20to%20Debian%2013%20%F0%9F%90%A7%22%3A%20Overview%20%20%20There%20comes%20a%20point%20in%20every%20Linux%20journey%20where%20the%20distro%20that%20taught%20you..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23hiper2d-what-when-users&summary=Today%27s%20read%20@%20%22What%20to%20do%20when%20users%20create%20multiple%20accounts%20to%20abuse%20your%20AI%22%3A%20Someone%20made%20six%20Google%20accounts%20to%20keep%20playing%20my%20AI%20game%20for%20free.%20Catching%20them%20took%20me%20deep%20into%20what%20your%20browser%20tells%20any%20website%20about%20you%2C%20without%20asking."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Why%20I%20Switched%20from%20Linux%20Mint%20to%20Debian%2013%20%F0%9F%90%A7%22%3A%20Overview%20%20%20There%20comes%20a%20point%20in%20every%20Linux%20journey%20where%20the%20distro%20that%20taught%20you...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23playfulprogramming-why-switched-from"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22What%20to%20do%20when%20users%20create%20multiple%20accounts%20to%20abuse%20your%20AI%22%3A%20Someone%20made%20six%20Google%20accounts%20to%20keep%20playing%20my%20AI%20game%20for%20free.%20Catching%20them%20took%20me%20deep%20into%20what%20your%20browser%20tells%20any%20website%20about%20you%2C%20without%20asking.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23hiper2d-what-when-users"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Why%20I%20Switched%20from%20Linux%20Mint%20to%20Debian%2013%20%F0%9F%90%A7%22%3A%20Overview%20%20%20There%20comes%20a%20point%20in%20every%20Linux%20journey%20where%20the%20distro%20that%20taught%20you...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23playfulprogramming-why-switched-from"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22What%20to%20do%20when%20users%20create%20multiple%20accounts%20to%20abuse%20your%20AI%22%3A%20Someone%20made%20six%20Google%20accounts%20to%20keep%20playing%20my%20AI%20game%20for%20free.%20Catching%20them%20took%20me%20deep%20into%20what%20your%20browser%20tells%20any%20website%20about%20you%2C%20without%20asking.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23hiper2d-what-when-users"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#playfulprogramming-why-switched-from').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#hiper2d-what-when-users').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="pratyush_ranjan_roul-how-cometflow-handles">
+<div class="aotd-card" id="andrewjscott-status-2127358922671497266">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/pratyush_ranjan_roul/how-cometflow-do-handles-messy-prompts-a-look-at-localresilience-fallback-ux-5e4g" target="_blank" rel="noopener">
-    How Cometflow Do Handles Messy Prompts: A Look at Local Resilience &amp; Fallback UX
+  <a class="aotd-title" href="https://twitter.com/andrewjscott/status/2127358922671497266" target="_blank" rel="noopener">
+    No WiFi on British Airways today: SSL certificate expired
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">8 reactions</span>
+    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">218 points</span>
   </div>
-  <p class="aotd-summary">When users type prompts on mobile, typos are not an edge case—they are the norm. Autocorrect...</p>
+  <p class="aotd-summary">No WiFi on @British_Airways today because their SSL certificate expired four days ago. 
+CTO should be fired, because this takes precisely 5 minutes to fix. Seems particularly ironic given the current spate of cybersecurity issues. 
+Thank god they&#x27;re switching to @Starlink</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23pratyush_ranjan_roul-how-cometflow-handles&summary=Today%27s%20read%20@%20%22How%20Cometflow%20Do%20Handles%20Messy%20Prompts%3A%20A%20Look%20at%20Local%20Resilience%20%26%20Fallback%20UX%22%3A%20When%20users%20type%20prompts%20on%20mobile%2C%20typos%20are%20not%20an%20edge%20case%E2%80%94they%20are%20the%20norm.%20Autocorrect..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23andrewjscott-status-2127358922671497266&summary=Today%27s%20read%20@%20%22No%20WiFi%20on%20British%20Airways%20today%3A%20SSL%20certificate%20expired%22%3A%20No%20WiFi%20on%20%40British_Airways%20today%20because%20their%20SSL%20certificate%20expired%20four%20days%20ago.%20%0ACTO%20should%20be%20fired%2C%20because%20this%20takes%20precisely%205%20minutes%20to%20fix.%20Seems%20particularly%20ironic%20given%20the%20current%20spate%20of%20cybersecurity%20issues.%20%0AThank%20god%20they%27re%20switching%20to%20%40Starlink"
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22How%20Cometflow%20Do%20Handles%20Messy%20Prompts%3A%20A%20Look%20at%20Local%20Resilience%20%26%20Fallback%20UX%22%3A%20When%20users%20type%20prompts%20on%20mobile%2C%20typos%20are%20not%20an%20edge%20case%E2%80%94they%20are%20the%20norm.%20Autocorrect...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23pratyush_ranjan_roul-how-cometflow-handles"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22No%20WiFi%20on%20British%20Airways%20today%3A%20SSL%20certificate%20expired%22%3A%20No%20WiFi%20on%20%40British_Airways%20today%20because%20their%20SSL%20certificate%20expired%20four%20days%20ago.%20%0ACTO%20should%20be%20fired%2C%20because%20this%20takes%20precisely%205%20minutes%20to%20fix.%20Seems%20particularly%20ironic%20given%20the%20current%20spate%20of%20cybersecurity%20issues.%20%0AThank%20god%20they%27re%20switching%20to%20%40Starlink&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23andrewjscott-status-2127358922671497266"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22How%20Cometflow%20Do%20Handles%20Messy%20Prompts%3A%20A%20Look%20at%20Local%20Resilience%20%26%20Fallback%20UX%22%3A%20When%20users%20type%20prompts%20on%20mobile%2C%20typos%20are%20not%20an%20edge%20case%E2%80%94they%20are%20the%20norm.%20Autocorrect...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23pratyush_ranjan_roul-how-cometflow-handles"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22No%20WiFi%20on%20British%20Airways%20today%3A%20SSL%20certificate%20expired%22%3A%20No%20WiFi%20on%20%40British_Airways%20today%20because%20their%20SSL%20certificate%20expired%20four%20days%20ago.%20%0ACTO%20should%20be%20fired%2C%20because%20this%20takes%20precisely%205%20minutes%20to%20fix.%20Seems%20particularly%20ironic%20given%20the%20current%20spate%20of%20cybersecurity%20issues.%20%0AThank%20god%20they%27re%20switching%20to%20%40Starlink%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23andrewjscott-status-2127358922671497266"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#pratyush_ranjan_roul-how-cometflow-handles').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#andrewjscott-status-2127358922671497266').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Programming { #programming }
 
-<div class="aotd-card" id="georgekobaidze-unpacked-collection-expressions">
+<div class="aotd-card" id="quixiai-nvdriver">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm" target="_blank" rel="noopener">
-    C# 15 Unpacked: Collection Expressions Finally Take Arguments
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">4 min read</span>
-    <span class="aotd-badge">20 reactions</span>
-  </div>
-  <p class="aotd-summary">All the code in this series is available on GitHub. Clone it, run it, and try breaking it yourself....</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23georgekobaidze-unpacked-collection-expressions&summary=Today%27s%20read%20@%20%22C%23%2015%20Unpacked%3A%20Collection%20Expressions%20Finally%20Take%20Arguments%22%3A%20All%20the%20code%20in%20this%20series%20is%20available%20on%20GitHub.%20Clone%20it%2C%20run%20it%2C%20and%20try%20breaking%20it%20yourself...."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22C%23%2015%20Unpacked%3A%20Collection%20Expressions%20Finally%20Take%20Arguments%22%3A%20All%20the%20code%20in%20this%20series%20is%20available%20on%20GitHub.%20Clone%20it%2C%20run%20it%2C%20and%20try%20breaking%20it%20yourself....&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23georgekobaidze-unpacked-collection-expressions"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22C%23%2015%20Unpacked%3A%20Collection%20Expressions%20Finally%20Take%20Arguments%22%3A%20All%20the%20code%20in%20this%20series%20is%20available%20on%20GitHub.%20Clone%20it%2C%20run%20it%2C%20and%20try%20breaking%20it%20yourself....%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23georgekobaidze-unpacked-collection-expressions"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#georgekobaidze-unpacked-collection-expressions').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="abedegno-borland-reborn">
-  <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://github.com/abedegno/borland-reborn" target="_blank" rel="noopener">
-    Borland&#x27;s DOS compilers, rebuilt from their own binaries
+  <a class="aotd-title" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">
+    Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">232 points</span>
+    <span class="aotd-badge">909 points</span>
   </div>
-  <p class="aotd-summary">Borland&#x27;s DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0&#x27;s BCC.EXE. - abedegno/borland-reborn</p>
+  <p class="aotd-summary">Contribute to QuixiAI/nvdriver development by creating an account on GitHub.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23abedegno-borland-reborn&summary=Today%27s%20read%20@%20%22Borland%27s%20DOS%20compilers%2C%20rebuilt%20from%20their%20own%20binaries%22%3A%20Borland%27s%20DOS%20compilers%2C%20recovered%20as%20source%20that%20rebuilds%20the%20original%20binaries%20byte%20for%20byte.%20First%20up%3A%20Borland%20C%2B%2B%202.0%27s%20BCC.EXE.%20-%20abedegno/borland-reborn"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23quixiai-nvdriver&summary=Today%27s%20read%20@%20%22Nvdriver%20is%20a%20clean-room%2C%20open-source%20Rust%20Linux%20kernel%20driver%20for%20Nvidia%20GPUs%22%3A%20Contribute%20to%20QuixiAI/nvdriver%20development%20by%20creating%20an%20account%20on%20GitHub."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Borland%27s%20DOS%20compilers%2C%20rebuilt%20from%20their%20own%20binaries%22%3A%20Borland%27s%20DOS%20compilers%2C%20recovered%20as%20source%20that%20rebuilds%20the%20original%20binaries%20byte%20for%20byte.%20First%20up%3A%20Borland%20C%2B%2B%202.0%27s%20BCC.EXE.%20-%20abedegno/borland-reborn&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23abedegno-borland-reborn"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Nvdriver%20is%20a%20clean-room%2C%20open-source%20Rust%20Linux%20kernel%20driver%20for%20Nvidia%20GPUs%22%3A%20Contribute%20to%20QuixiAI/nvdriver%20development%20by%20creating%20an%20account%20on%20GitHub.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23quixiai-nvdriver"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Borland%27s%20DOS%20compilers%2C%20rebuilt%20from%20their%20own%20binaries%22%3A%20Borland%27s%20DOS%20compilers%2C%20recovered%20as%20source%20that%20rebuilds%20the%20original%20binaries%20byte%20for%20byte.%20First%20up%3A%20Borland%20C%2B%2B%202.0%27s%20BCC.EXE.%20-%20abedegno/borland-reborn%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23abedegno-borland-reborn"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Nvdriver%20is%20a%20clean-room%2C%20open-source%20Rust%20Linux%20kernel%20driver%20for%20Nvidia%20GPUs%22%3A%20Contribute%20to%20QuixiAI/nvdriver%20development%20by%20creating%20an%20account%20on%20GitHub.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23quixiai-nvdriver"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#abedegno-borland-reborn').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#quixiai-nvdriver').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="cyclopt_dimitrisk-your-model-upgrade">
-  <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/cyclopt_dimitrisk/your-model-upgrade-is-a-dependency-bump-with-a-security-surface-stop-shipping-it-like-a-config-18h9" target="_blank" rel="noopener">
-    Your model upgrade is a dependency bump with a security surface. Stop shipping it like a config tweak.
+<div class="aotd-card" id="rfoel-neural-network-that">
+  <div class="aotd-rank">Pick #2</div>
+  <a class="aotd-title" href="https://dev.to/rfoel/a-neural-network-that-learned-truco-from-scratch-in-36-minutes-2j88" target="_blank" rel="noopener">
+    A neural network that learned truco from scratch in 36 minutes
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">6 reactions</span>
+    <span class="aotd-badge">6 min read</span>
+    <span class="aotd-badge">13 reactions</span>
   </div>
-  <p class="aotd-summary">Most teams would never bump a major version of their auth library on a Friday afternoon without...</p>
+  <p class="aotd-summary">No human games and no copying another model. A 48k-parameter network learned the Brazilian card game truco by playing itself, in TypeScript, on a Mac&#x27;s CPU.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23cyclopt_dimitrisk-your-model-upgrade&summary=Today%27s%20read%20@%20%22Your%20model%20upgrade%20is%20a%20dependency%20bump%20with%20a%20security%20surface.%20Stop%20shipping%20it%20like%20a%20config%20tweak.%22%3A%20Most%20teams%20would%20never%20bump%20a%20major%20version%20of%20their%20auth%20library%20on%20a%20Friday%20afternoon%20without..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23rfoel-neural-network-that&summary=Today%27s%20read%20@%20%22A%20neural%20network%20that%20learned%20truco%20from%20scratch%20in%2036%20minutes%22%3A%20No%20human%20games%20and%20no%20copying%20another%20model.%20A%2048k-parameter%20network%20learned%20the%20Brazilian%20card%20game%20truco%20by%20playing%20itself%2C%20in%20TypeScript%2C%20on%20a%20Mac%27s%20CPU."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Your%20model%20upgrade%20is%20a%20dependency%20bump%20with%20a%20security%20surface.%20Stop%20shipping%20it%20like%20a%20config%20tweak.%22%3A%20Most%20teams%20would%20never%20bump%20a%20major%20version%20of%20their%20auth%20library%20on%20a%20Friday%20afternoon%20without...&url=https%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23cyclopt_dimitrisk-your-model-upgrade"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22A%20neural%20network%20that%20learned%20truco%20from%20scratch%20in%2036%20minutes%22%3A%20No%20human%20games%20and%20no%20copying%20another%20model.%20A%2048k-parameter%20network%20learned%20the%20Brazilian%20card%20game%20truco%20by%20playing%20itself%2C%20in%20TypeScript%2C%20on%20a%20Mac%27s%20CPU.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23rfoel-neural-network-that"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Your%20model%20upgrade%20is%20a%20dependency%20bump%20with%20a%20security%20surface.%20Stop%20shipping%20it%20like%20a%20config%20tweak.%22%3A%20Most%20teams%20would%20never%20bump%20a%20major%20version%20of%20their%20auth%20library%20on%20a%20Friday%20afternoon%20without...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-11-30/%23cyclopt_dimitrisk-your-model-upgrade"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22A%20neural%20network%20that%20learned%20truco%20from%20scratch%20in%2036%20minutes%22%3A%20No%20human%20games%20and%20no%20copying%20another%20model.%20A%2048k-parameter%20network%20learned%20the%20Brazilian%20card%20game%20truco%20by%20playing%20itself%2C%20in%20TypeScript%2C%20on%20a%20Mac%27s%20CPU.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23rfoel-neural-network-that"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-11-30/#cyclopt_dimitrisk-your-model-upgrade').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#rfoel-neural-network-that').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="lilvoda-calculating-receipt-totals">
+  <div class="aotd-rank">Pick #3</div>
+  <a class="aotd-title" href="https://dev.to/lilvoda/calculating-receipt-totals-when-tax-is-already-included-3507" target="_blank" rel="noopener">
+    Calculating receipt totals when tax is already included
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">2 min read</span>
+    <span class="aotd-badge">10 reactions</span>
+  </div>
+  <p class="aotd-summary">A TypeScript walkthrough of included tax, discounts, and rounding, with fixtures that catch tax being added twice.</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23lilvoda-calculating-receipt-totals&summary=Today%27s%20read%20@%20%22Calculating%20receipt%20totals%20when%20tax%20is%20already%20included%22%3A%20A%20TypeScript%20walkthrough%20of%20included%20tax%2C%20discounts%2C%20and%20rounding%2C%20with%20fixtures%20that%20catch%20tax%20being%20added%20twice."
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Calculating%20receipt%20totals%20when%20tax%20is%20already%20included%22%3A%20A%20TypeScript%20walkthrough%20of%20included%20tax%2C%20discounts%2C%20and%20rounding%2C%20with%20fixtures%20that%20catch%20tax%20being%20added%20twice.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23lilvoda-calculating-receipt-totals"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Calculating%20receipt%20totals%20when%20tax%20is%20already%20included%22%3A%20A%20TypeScript%20walkthrough%20of%20included%20tax%2C%20discounts%2C%20and%20rounding%2C%20with%20fixtures%20that%20catch%20tax%20being%20added%20twice.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-01/%23lilvoda-calculating-receipt-totals"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-01/#lilvoda-calculating-receipt-totals').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-footer" markdown="1">
-Auto-generated by Article-of-the-Day.bot on 30-Nov-2026 at 14:15 IST &nbsp;·&nbsp;
+Auto-generated by Article-of-the-Day.bot on 01-Dec-2026 at 21:48 IST &nbsp;·&nbsp;
 [View archive →](archive.md)
 </div>
 
