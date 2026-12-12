@@ -1,10 +1,10 @@
 ---
-title: "Article of the Day | 11 Dec 2026"
-description: "Today's top pick: I Compared 4 LLMs on the Same 100 Real-World Tasks. The Cheapest Model Wasn't.... Plus 8 more curated long-reads across AI & Data · Product · Programming."
-date: 2026-12-11
+title: "Article of the Day | 12 Dec 2026"
+description: "Today's top pick: I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How.... Plus 8 more curated long-reads across AI & Data · Product · Programming."
+date: 2026-12-12
 ---
 
-# Top Articles of the Day | 11-Dec-2026
+# Top Articles of the Day | 12-Dec-2026
 
 Read the best articles of today, from around the globe, curated at one place for you!
 
@@ -16,184 +16,178 @@ Read the best articles of today, from around the globe, curated at one place for
 
 ## AI & Data { #ai-data }
 
-<div class="aotd-card" id="katul1512-compared-llms-the">
+<div class="aotd-card" id="necoz-built-neuroplastic-from">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/katul1512/i-compared-4-llms-on-the-same-100-real-world-tasks-the-cheapest-model-wasnt-necessarily-the-best-1ma2" target="_blank" rel="noopener">
-    I Compared 4 LLMs on the Same 100 Real-World Tasks. The Cheapest Model Wasn&#x27;t Necessarily the Best.
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">13 min read</span>
-    <span class="aotd-badge">6 reactions</span>
-  </div>
-  <p class="aotd-summary">GPT vs Gemini vs Claude vs an Open-Source Model: A practical benchmark of accuracy, latency, token...</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23katul1512-compared-llms-the&summary=Today%27s%20read%20@%20%22I%20Compared%204%20LLMs%20on%20the%20Same%20100%20Real-World%20Tasks.%20The%20Cheapest%20Model%20Wasn%27t%20Necessarily%20the%20Best.%22%3A%20GPT%20vs%20Gemini%20vs%20Claude%20vs%20an%20Open-Source%20Model%3A%20A%20practical%20benchmark%20of%20accuracy%2C%20latency%2C%20token..."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Compared%204%20LLMs%20on%20the%20Same%20100%20Real-World%20Tasks.%20The%20Cheapest%20Model%20Wasn%27t%20Necessarily%20the%20Best.%22%3A%20GPT%20vs%20Gemini%20vs%20Claude%20vs%20an%20Open-Source%20Model%3A%20A%20practical%20benchmark%20of%20accuracy%2C%20latency%2C%20token...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23katul1512-compared-llms-the"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Compared%204%20LLMs%20on%20the%20Same%20100%20Real-World%20Tasks.%20The%20Cheapest%20Model%20Wasn%27t%20Necessarily%20the%20Best.%22%3A%20GPT%20vs%20Gemini%20vs%20Claude%20vs%20an%20Open-Source%20Model%3A%20A%20practical%20benchmark%20of%20accuracy%2C%20latency%2C%20token...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23katul1512-compared-llms-the"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#katul1512-compared-llms-the').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="rimsha_kanwal-day-4090-does">
-  <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/rimsha_kanwal/day-4090-does-your-rag-retrieve-evidence-for-every-part-57aa" target="_blank" rel="noopener">
-    Day 40/90: Does Your RAG Retrieve Evidence for Every Part?
+  <a class="aotd-title" href="https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26" target="_blank" rel="noopener">
+    I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
     <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">10 reactions</span>
+    <span class="aotd-badge">29 reactions</span>
   </div>
-  <p class="aotd-summary">Yesterday&#x27;s multi-query retrieval rewrote one question in several ways. But some questions are...</p>
+  <p class="aotd-summary">God morning. 👑  Most AI models are static. You train them on a massive server, freeze the weights,...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rimsha_kanwal-day-4090-does&summary=Today%27s%20read%20@%20%22Day%2040/90%3A%20Does%20Your%20RAG%20Retrieve%20Evidence%20for%20Every%20Part%3F%22%3A%20Yesterday%27s%20multi-query%20retrieval%20rewrote%20one%20question%20in%20several%20ways.%20But%20some%20questions%20are..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23necoz-built-neuroplastic-from&summary=Today%27s%20read%20@%20%22I%20Built%20a%20Neuroplastic%20AI%20from%20Scratch%20in%20Pure%20Python%20%28No%20PyTorch%29.%20Here%E2%80%99s%20How%20It%20Learns%20on%20the%20Fly.%22%3A%20God%20morning.%20%F0%9F%91%91%20%20Most%20AI%20models%20are%20static.%20You%20train%20them%20on%20a%20massive%20server%2C%20freeze%20the%20weights%2C..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Day%2040/90%3A%20Does%20Your%20RAG%20Retrieve%20Evidence%20for%20Every%20Part%3F%22%3A%20Yesterday%27s%20multi-query%20retrieval%20rewrote%20one%20question%20in%20several%20ways.%20But%20some%20questions%20are...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rimsha_kanwal-day-4090-does"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Built%20a%20Neuroplastic%20AI%20from%20Scratch%20in%20Pure%20Python%20%28No%20PyTorch%29.%20Here%E2%80%99s%20How%20It%20Learns%20on%20the%20Fly.%22%3A%20God%20morning.%20%F0%9F%91%91%20%20Most%20AI%20models%20are%20static.%20You%20train%20them%20on%20a%20massive%20server%2C%20freeze%20the%20weights%2C...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23necoz-built-neuroplastic-from"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Day%2040/90%3A%20Does%20Your%20RAG%20Retrieve%20Evidence%20for%20Every%20Part%3F%22%3A%20Yesterday%27s%20multi-query%20retrieval%20rewrote%20one%20question%20in%20several%20ways.%20But%20some%20questions%20are...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rimsha_kanwal-day-4090-does"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Built%20a%20Neuroplastic%20AI%20from%20Scratch%20in%20Pure%20Python%20%28No%20PyTorch%29.%20Here%E2%80%99s%20How%20It%20Learns%20on%20the%20Fly.%22%3A%20God%20morning.%20%F0%9F%91%91%20%20Most%20AI%20models%20are%20static.%20You%20train%20them%20on%20a%20massive%20server%2C%20freeze%20the%20weights%2C...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23necoz-built-neuroplastic-from"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#rimsha_kanwal-day-4090-does').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#necoz-built-neuroplastic-from').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="vultr-deploying-trino-amazon">
-  <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/vultr/deploying-trino-as-an-amazon-athena-alternative-1o7l" target="_blank" rel="noopener">
-    Deploying Trino as an Amazon Athena Alternative
+<div class="aotd-card" id="adityajha2005-what-openai-anthropic">
+  <div class="aotd-rank">Pick #2</div>
+  <a class="aotd-title" href="https://dev.to/adityajha2005/what-openai-anthropic-and-meta-actually-ask-in-ai-engineering-interviews-3kn7" target="_blank" rel="noopener">
+    What OpenAI, Anthropic and Meta actually ask in AI engineering interviews
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">15 min read</span>
+    <span class="aotd-badge">9 min read</span>
     <span class="aotd-badge">5 reactions</span>
   </div>
-  <p class="aotd-summary">Amazon Athena is a serverless query service that analyzes data in Amazon S3 using SQL and supports...</p>
+  <p class="aotd-summary">I built LLM Dojo, a free course and interview question bank for AI engineers. Building it meant...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23vultr-deploying-trino-amazon&summary=Today%27s%20read%20@%20%22Deploying%20Trino%20as%20an%20Amazon%20Athena%20Alternative%22%3A%20Amazon%20Athena%20is%20a%20serverless%20query%20service%20that%20analyzes%20data%20in%20Amazon%20S3%20using%20SQL%20and%20supports..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23adityajha2005-what-openai-anthropic&summary=Today%27s%20read%20@%20%22What%20OpenAI%2C%20Anthropic%20and%20Meta%20actually%20ask%20in%20AI%20engineering%20interviews%22%3A%20I%20built%20LLM%20Dojo%2C%20a%20free%20course%20and%20interview%20question%20bank%20for%20AI%20engineers.%20Building%20it%20meant..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Deploying%20Trino%20as%20an%20Amazon%20Athena%20Alternative%22%3A%20Amazon%20Athena%20is%20a%20serverless%20query%20service%20that%20analyzes%20data%20in%20Amazon%20S3%20using%20SQL%20and%20supports...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23vultr-deploying-trino-amazon"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22What%20OpenAI%2C%20Anthropic%20and%20Meta%20actually%20ask%20in%20AI%20engineering%20interviews%22%3A%20I%20built%20LLM%20Dojo%2C%20a%20free%20course%20and%20interview%20question%20bank%20for%20AI%20engineers.%20Building%20it%20meant...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23adityajha2005-what-openai-anthropic"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Deploying%20Trino%20as%20an%20Amazon%20Athena%20Alternative%22%3A%20Amazon%20Athena%20is%20a%20serverless%20query%20service%20that%20analyzes%20data%20in%20Amazon%20S3%20using%20SQL%20and%20supports...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23vultr-deploying-trino-amazon"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22What%20OpenAI%2C%20Anthropic%20and%20Meta%20actually%20ask%20in%20AI%20engineering%20interviews%22%3A%20I%20built%20LLM%20Dojo%2C%20a%20free%20course%20and%20interview%20question%20bank%20for%20AI%20engineers.%20Building%20it%20meant...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23adityajha2005-what-openai-anthropic"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#vultr-deploying-trino-amazon').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#adityajha2005-what-openai-anthropic').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="sumama-jameel-stranger-trained">
+  <div class="aotd-rank">Pick #3</div>
+  <a class="aotd-title" href="https://dev.to/sumama-jameel/a-stranger-trained-a-3b-model-on-a-2gb-laptop-gpu-and-gave-me-credits-without-telling-me-12j5" target="_blank" rel="noopener">
+    A Stranger Trained A 3B Model On A 2GB Laptop GPU. And Gave Me Credits Without Telling Me.
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">3 min read</span>
+    <span class="aotd-badge">5 reactions</span>
+  </div>
+  <p class="aotd-summary">I was scrolling Hugging Face and found my own name inside somebody else&#x27;s model card.  Not a comment...</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23sumama-jameel-stranger-trained&summary=Today%27s%20read%20@%20%22A%20Stranger%20Trained%20A%203B%20Model%20On%20A%202GB%20Laptop%20GPU.%20And%20Gave%20Me%20Credits%20Without%20Telling%20Me.%22%3A%20I%20was%20scrolling%20Hugging%20Face%20and%20found%20my%20own%20name%20inside%20somebody%20else%27s%20model%20card.%20%20Not%20a%20comment..."
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22A%20Stranger%20Trained%20A%203B%20Model%20On%20A%202GB%20Laptop%20GPU.%20And%20Gave%20Me%20Credits%20Without%20Telling%20Me.%22%3A%20I%20was%20scrolling%20Hugging%20Face%20and%20found%20my%20own%20name%20inside%20somebody%20else%27s%20model%20card.%20%20Not%20a%20comment...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23sumama-jameel-stranger-trained"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22A%20Stranger%20Trained%20A%203B%20Model%20On%20A%202GB%20Laptop%20GPU.%20And%20Gave%20Me%20Credits%20Without%20Telling%20Me.%22%3A%20I%20was%20scrolling%20Hugging%20Face%20and%20found%20my%20own%20name%20inside%20somebody%20else%27s%20model%20card.%20%20Not%20a%20comment...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23sumama-jameel-stranger-trained"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#sumama-jameel-stranger-trained').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Product { #product }
 
-<div class="aotd-card" id="rajni_walia_e6082454c67a9-best-receptionists-for">
+<div class="aotd-card" id="azaleakuts-how-compare-gld">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/rajni_walia_e6082454c67a9/best-ai-receptionists-for-small-businesses-in-2027-27mj" target="_blank" rel="noopener">
-    Best AI Receptionists for Small Businesses in 2027
+  <a class="aotd-title" href="https://dev.to/azaleakuts/how-to-compare-gld-and-paxg-in-a-price-widget-1oe1" target="_blank" rel="noopener">
+    How to compare GLD and PAXG in a price widget
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">8 min read</span>
-    <span class="aotd-badge">23 reactions</span>
+    <span class="aotd-badge">3 min read</span>
+    <span class="aotd-badge">7 reactions</span>
   </div>
-  <p class="aotd-summary">A customer calls to move a Friday appointment to Monday. The AI receptionist says, “You’re all set.”...</p>
+  <p class="aotd-summary">It&#x27;s Saturday. A gold widget shows GLD at $360 and PAXG at $4,020. The first number is Friday&#x27;s...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rajni_walia_e6082454c67a9-best-receptionists-for&summary=Today%27s%20read%20@%20%22Best%20AI%20Receptionists%20for%20Small%20Businesses%20in%202027%22%3A%20A%20customer%20calls%20to%20move%20a%20Friday%20appointment%20to%20Monday.%20The%20AI%20receptionist%20says%2C%20%E2%80%9CYou%E2%80%99re%20all%20set.%E2%80%9D..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23azaleakuts-how-compare-gld&summary=Today%27s%20read%20@%20%22How%20to%20compare%20GLD%20and%20PAXG%20in%20a%20price%20widget%22%3A%20It%27s%20Saturday.%20A%20gold%20widget%20shows%20GLD%20at%20%24360%20and%20PAXG%20at%20%244%2C020.%20The%20first%20number%20is%20Friday%27s..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Best%20AI%20Receptionists%20for%20Small%20Businesses%20in%202027%22%3A%20A%20customer%20calls%20to%20move%20a%20Friday%20appointment%20to%20Monday.%20The%20AI%20receptionist%20says%2C%20%E2%80%9CYou%E2%80%99re%20all%20set.%E2%80%9D...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rajni_walia_e6082454c67a9-best-receptionists-for"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22How%20to%20compare%20GLD%20and%20PAXG%20in%20a%20price%20widget%22%3A%20It%27s%20Saturday.%20A%20gold%20widget%20shows%20GLD%20at%20%24360%20and%20PAXG%20at%20%244%2C020.%20The%20first%20number%20is%20Friday%27s...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23azaleakuts-how-compare-gld"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Best%20AI%20Receptionists%20for%20Small%20Businesses%20in%202027%22%3A%20A%20customer%20calls%20to%20move%20a%20Friday%20appointment%20to%20Monday.%20The%20AI%20receptionist%20says%2C%20%E2%80%9CYou%E2%80%99re%20all%20set.%E2%80%9D...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23rajni_walia_e6082454c67a9-best-receptionists-for"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22How%20to%20compare%20GLD%20and%20PAXG%20in%20a%20price%20widget%22%3A%20It%27s%20Saturday.%20A%20gold%20widget%20shows%20GLD%20at%20%24360%20and%20PAXG%20at%20%244%2C020.%20The%20first%20number%20is%20Friday%27s...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23azaleakuts-how-compare-gld"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#rajni_walia_e6082454c67a9-best-receptionists-for').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#azaleakuts-how-compare-gld').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="necoz-tests-were-100">
+<div class="aotd-card" id="posts-2026-yes-indeed">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb" target="_blank" rel="noopener">
-    100% Green Tests, 0% Ready for Real Code
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">4 min read</span>
-    <span class="aotd-badge">35 reactions</span>
-  </div>
-  <p class="aotd-summary">72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23necoz-tests-were-100&summary=Today%27s%20read%20@%20%22100%25%20Green%20Tests%2C%200%25%20Ready%20for%20Real%20Code%22%3A%2072%20passing%20tests%20felt%20pretty%20safe.%20That%20was%20the%20exact%20moment%20I%20should%20have%20started%20worrying.%20%20%20%20%20%20%20%20%20..."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22100%25%20Green%20Tests%2C%200%25%20Ready%20for%20Real%20Code%22%3A%2072%20passing%20tests%20felt%20pretty%20safe.%20That%20was%20the%20exact%20moment%20I%20should%20have%20started%20worrying.%20%20%20%20%20%20%20%20%20...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23necoz-tests-were-100"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22100%25%20Green%20Tests%2C%200%25%20Ready%20for%20Real%20Code%22%3A%2072%20passing%20tests%20felt%20pretty%20safe.%20That%20was%20the%20exact%20moment%20I%20should%20have%20started%20worrying.%20%20%20%20%20%20%20%20%20...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23necoz-tests-were-100"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#necoz-tests-were-100').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="franzbruckhoff-status-2130839147124519241">
-  <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://twitter.com/franzbruckhoff/status/2130839147124519241" target="_blank" rel="noopener">
-    US govt and frontier AI labs plotting to kill off open-weight AI models?
+  <a class="aotd-title" href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/" target="_blank" rel="noopener">
+    MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
     <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">825 points</span>
+    <span class="aotd-badge">605 points</span>
   </div>
-  <p class="aotd-summary">Just came off a call. The situation is serious.
-
-There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.
-
-They likely do this for three main reasons:
-
-1) More and more users are adopting powerful open-weight models…</p>
+  <p class="aotd-summary">A blog for researchers and open source contributors</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23franzbruckhoff-status-2130839147124519241&summary=Today%27s%20read%20@%20%22US%20govt%20and%20frontier%20AI%20labs%20plotting%20to%20kill%20off%20open-weight%20AI%20models%3F%22%3A%20Just%20came%20off%20a%20call.%20The%20situation%20is%20serious.%0A%0AThere%20are%20rumors%20that%20right%20now%2C%20in%20exactly%20this%20moment%2C%20the%20government%20and%20frontier%20AI%20labs%20are%20plotting%20to%20kill%20off%20open-weight%20AI%20models.%0A%0AThey%20likely%20do%20this%20for%20three%20main%20reasons%3A%0A%0A1%29%20More%20and%20more%20users%20are%20adopting%20powerful%20open-weight%20models%E2%80%A6"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23posts-2026-yes-indeed&summary=Today%27s%20read%20@%20%22MSNightmare%2C%20researcher%20who%20disclosed%2014%20Windows%20zero%20days%2C%20reportedly%20dead%22%3A%20A%20blog%20for%20researchers%20and%20open%20source%20contributors"
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22US%20govt%20and%20frontier%20AI%20labs%20plotting%20to%20kill%20off%20open-weight%20AI%20models%3F%22%3A%20Just%20came%20off%20a%20call.%20The%20situation%20is%20serious.%0A%0AThere%20are%20rumors%20that%20right%20now%2C%20in%20exactly%20this%20moment%2C%20the%20government%20and%20frontier%20AI%20labs%20are%20plotting%20to%20kill%20off%20open-weight%20AI%20models.%0A%0AThey%20likely%20do%20this%20for%20three%20main%20reasons%3A%0A%0A1%29%20More%20and%20more%20users%20are%20adopting%20powerful%20open-weight%20models%E2%80%A6&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23franzbruckhoff-status-2130839147124519241"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22MSNightmare%2C%20researcher%20who%20disclosed%2014%20Windows%20zero%20days%2C%20reportedly%20dead%22%3A%20A%20blog%20for%20researchers%20and%20open%20source%20contributors&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23posts-2026-yes-indeed"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22US%20govt%20and%20frontier%20AI%20labs%20plotting%20to%20kill%20off%20open-weight%20AI%20models%3F%22%3A%20Just%20came%20off%20a%20call.%20The%20situation%20is%20serious.%0A%0AThere%20are%20rumors%20that%20right%20now%2C%20in%20exactly%20this%20moment%2C%20the%20government%20and%20frontier%20AI%20labs%20are%20plotting%20to%20kill%20off%20open-weight%20AI%20models.%0A%0AThey%20likely%20do%20this%20for%20three%20main%20reasons%3A%0A%0A1%29%20More%20and%20more%20users%20are%20adopting%20powerful%20open-weight%20models%E2%80%A6%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23franzbruckhoff-status-2130839147124519241"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22MSNightmare%2C%20researcher%20who%20disclosed%2014%20Windows%20zero%20days%2C%20reportedly%20dead%22%3A%20A%20blog%20for%20researchers%20and%20open%20source%20contributors%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23posts-2026-yes-indeed"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#franzbruckhoff-status-2130839147124519241').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#posts-2026-yes-indeed').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="deenuu1-agent-your-agent">
+  <div class="aotd-rank">Pick #3</div>
+  <a class="aotd-title" href="https://dev.to/deenuu1/ai-agent-ux-your-agent-harness-has-two-users-353p" target="_blank" rel="noopener">
+    AI Agent UX: Your Agent Harness Has Two Users
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">12 min read</span>
+    <span class="aotd-badge">1 reactions</span>
+  </div>
+  <p class="aotd-summary">AI Agent UX: Your Agent Harness Has Two Users     AI agent UX is the design of two...</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23deenuu1-agent-your-agent&summary=Today%27s%20read%20@%20%22AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%22%3A%20AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%20%20%20%20%20AI%20agent%20UX%20is%20the%20design%20of%20two..."
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%22%3A%20AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%20%20%20%20%20AI%20agent%20UX%20is%20the%20design%20of%20two...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23deenuu1-agent-your-agent"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%22%3A%20AI%20Agent%20UX%3A%20Your%20Agent%20Harness%20Has%20Two%20Users%20%20%20%20%20AI%20agent%20UX%20is%20the%20design%20of%20two...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23deenuu1-agent-your-agent"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#deenuu1-agent-your-agent').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
@@ -207,23 +201,23 @@ They likely do this for three main reasons:
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">790 points</span>
+    <span class="aotd-badge">1,128 points</span>
   </div>
   <p class="aotd-summary">A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23doc-security-2026-treginaldgibbons&summary=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23doc-security-2026-treginaldgibbons&summary=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23doc-security-2026-treginaldgibbons"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23doc-security-2026-treginaldgibbons"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23doc-security-2026-treginaldgibbons"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Is%20your%20son%20an%20open%20source%20AI%20hacker%3F%22%3A%20A%20fictional%20satirical%20homage%20to%20Adequacy.org%E2%80%99s%202001%20article%2C%20reimagined%20for%20the%20open-weight%20AI%20era.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23doc-security-2026-treginaldgibbons"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#doc-security-2026-treginaldgibbons').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#doc-security-2026-treginaldgibbons').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
@@ -231,62 +225,62 @@ They likely do this for three main reasons:
 <div class="aotd-card" id="openface">
   <div class="aotd-rank">Pick #2</div>
   <a class="aotd-title" href="https://openface.co/" target="_blank" rel="noopener">
-    OpenFace – a permanent archive for open-source AI models
+    OpenFace – A permanent archive for open-source AI models
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">236 points</span>
+    <span class="aotd-badge">964 points</span>
   </div>
   <p class="aotd-summary">Read this Hacker News article from openface.co.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23openface&summary=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20a%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23openface&summary=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20A%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20a%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23openface"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20A%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23openface"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20a%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23openface"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22OpenFace%20%E2%80%93%20A%20permanent%20archive%20for%20open-source%20AI%20models%22%3A%20Read%20this%20Hacker%20News%20article%20from%20openface.co.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23openface"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#openface').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#openface').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="blog-dexter-08b">
+<div class="aotd-card" id="gde-muse-brain-thin">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://steelmanlabs.com/blog/dexter-1-08b" target="_blank" rel="noopener">
-    Dexter-1-0.8B – fastest open source computer use VLA
+  <a class="aotd-title" href="https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e" target="_blank" rel="noopener">
+    Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">53 points</span>
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">6 min read</span>
+    <span class="aotd-badge">15 reactions</span>
   </div>
-  <p class="aotd-summary">An open, local visual-motor model that turns screen frames into mouse actions. Meet Dexter-1 0.8B.</p>
+  <p class="aotd-summary">Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23blog-dexter-08b&summary=Today%27s%20read%20@%20%22Dexter-1-0.8B%20%E2%80%93%20fastest%20open%20source%20computer%20use%20VLA%22%3A%20An%20open%2C%20local%20visual-motor%20model%20that%20turns%20screen%20frames%20into%20mouse%20actions.%20Meet%20Dexter-1%200.8B."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23gde-muse-brain-thin&summary=Today%27s%20read%20@%20%22Muse%20as%20Brain%3A%20Thin-Brain%20%2B%20Home-Hands%20Architecture%20and%20Token%20Economics%22%3A%20Subtitle%3A%20Why%20keeping%20your%20cloud%20AI%20assistant%20thin%E2%80%94and%20offloading%20execution%20to%20isolated%20workstation..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Dexter-1-0.8B%20%E2%80%93%20fastest%20open%20source%20computer%20use%20VLA%22%3A%20An%20open%2C%20local%20visual-motor%20model%20that%20turns%20screen%20frames%20into%20mouse%20actions.%20Meet%20Dexter-1%200.8B.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23blog-dexter-08b"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Muse%20as%20Brain%3A%20Thin-Brain%20%2B%20Home-Hands%20Architecture%20and%20Token%20Economics%22%3A%20Subtitle%3A%20Why%20keeping%20your%20cloud%20AI%20assistant%20thin%E2%80%94and%20offloading%20execution%20to%20isolated%20workstation...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23gde-muse-brain-thin"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Dexter-1-0.8B%20%E2%80%93%20fastest%20open%20source%20computer%20use%20VLA%22%3A%20An%20open%2C%20local%20visual-motor%20model%20that%20turns%20screen%20frames%20into%20mouse%20actions.%20Meet%20Dexter-1%200.8B.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-11/%23blog-dexter-08b"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Muse%20as%20Brain%3A%20Thin-Brain%20%2B%20Home-Hands%20Architecture%20and%20Token%20Economics%22%3A%20Subtitle%3A%20Why%20keeping%20your%20cloud%20AI%20assistant%20thin%E2%80%94and%20offloading%20execution%20to%20isolated%20workstation...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-12/%23gde-muse-brain-thin"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-11/#blog-dexter-08b').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-12/#gde-muse-brain-thin').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-footer" markdown="1">
-Auto-generated by Article-of-the-Day.bot on 11-Dec-2026 at 20:56 IST &nbsp;·&nbsp;
+Auto-generated by Article-of-the-Day.bot on 12-Dec-2026 at 20:26 IST &nbsp;·&nbsp;
 [View archive →](archive.md)
 </div>
 
