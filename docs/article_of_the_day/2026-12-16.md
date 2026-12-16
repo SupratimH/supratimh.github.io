@@ -1,6 +1,6 @@
 ---
 title: "Article of the Day | 16 Dec 2026"
-description: "Today's top pick: Your AI Agent Said the Task Was Complete. Can You Prove It?. Plus 8 more curated long-reads across AI & Data · Product · Programming."
+description: "Today's top pick: Semantic Caching in Bifrost with pgvector: A Hands-On Test. Plus 8 more curated long-reads across AI & Data · Product · Programming."
 date: 2026-12-16
 ---
 
@@ -16,31 +16,31 @@ Read the best articles of today, from around the globe, curated at one place for
 
 ## AI & Data { #ai-data }
 
-<div class="aotd-card" id="katul1512-your-agent-said">
+<div class="aotd-card" id="toffy-semantic-caching-bifrost">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/katul1512/your-ai-agent-said-the-task-was-complete-can-you-prove-it-1cih" target="_blank" rel="noopener">
-    Your AI Agent Said the Task Was Complete. Can You Prove It?
+  <a class="aotd-title" href="https://dev.to/toffy/semantic-caching-in-bifrost-with-pgvector-a-hands-on-test-482a" target="_blank" rel="noopener">
+    Semantic Caching in Bifrost with pgvector: A Hands-On Test
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">18 min read</span>
-    <span class="aotd-badge">6 reactions</span>
+    <span class="aotd-badge">14 min read</span>
+    <span class="aotd-badge">7 reactions</span>
   </div>
-  <p class="aotd-summary">Subtitle: Why agent success messages are not evidence of successful execution, and how to build...</p>
+  <p class="aotd-summary">LLM apps pay for the same answer twice when users phrase one question two ways. Semantic caching...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23katul1512-your-agent-said&summary=Today%27s%20read%20@%20%22Your%20AI%20Agent%20Said%20the%20Task%20Was%20Complete.%20Can%20You%20Prove%20It%3F%22%3A%20Subtitle%3A%20Why%20agent%20success%20messages%20are%20not%20evidence%20of%20successful%20execution%2C%20and%20how%20to%20build..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23toffy-semantic-caching-bifrost&summary=Today%27s%20read%20@%20%22Semantic%20Caching%20in%20Bifrost%20with%20pgvector%3A%20A%20Hands-On%20Test%22%3A%20LLM%20apps%20pay%20for%20the%20same%20answer%20twice%20when%20users%20phrase%20one%20question%20two%20ways.%20Semantic%20caching..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Your%20AI%20Agent%20Said%20the%20Task%20Was%20Complete.%20Can%20You%20Prove%20It%3F%22%3A%20Subtitle%3A%20Why%20agent%20success%20messages%20are%20not%20evidence%20of%20successful%20execution%2C%20and%20how%20to%20build...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23katul1512-your-agent-said"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Semantic%20Caching%20in%20Bifrost%20with%20pgvector%3A%20A%20Hands-On%20Test%22%3A%20LLM%20apps%20pay%20for%20the%20same%20answer%20twice%20when%20users%20phrase%20one%20question%20two%20ways.%20Semantic%20caching...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23toffy-semantic-caching-bifrost"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Your%20AI%20Agent%20Said%20the%20Task%20Was%20Complete.%20Can%20You%20Prove%20It%3F%22%3A%20Subtitle%3A%20Why%20agent%20success%20messages%20are%20not%20evidence%20of%20successful%20execution%2C%20and%20how%20to%20build...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23katul1512-your-agent-said"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Semantic%20Caching%20in%20Bifrost%20with%20pgvector%3A%20A%20Hands-On%20Test%22%3A%20LLM%20apps%20pay%20for%20the%20same%20answer%20twice%20when%20users%20phrase%20one%20question%20two%20ways.%20Semantic%20caching...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23toffy-semantic-caching-bifrost"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#katul1512-your-agent-said').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#toffy-semantic-caching-bifrost').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
@@ -74,31 +74,31 @@ Read the best articles of today, from around the globe, curated at one place for
 </div>
 
 
-<div class="aotd-card" id="marupxyyz01-how-uncensored-llms">
+<div class="aotd-card" id="visualeaf-best-postgresql-management">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/marupxyyz01/how-uncensored-llms-are-made-abliteration-explained-with-code-and-a-test-of-what-it-breaks-1d5" target="_blank" rel="noopener">
-    How Uncensored LLMs Are Made: Abliteration Explained With Code (and a Test of What It Breaks)
+  <a class="aotd-title" href="https://dev.to/visualeaf/8-best-postgresql-management-tools-2027-practical-comparison-3345" target="_blank" rel="noopener">
+    8 Best PostgreSQL Management Tools 2027: Practical Comparison
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">8 min read</span>
-    <span class="aotd-badge">4 reactions</span>
+    <span class="aotd-badge">23 min read</span>
+    <span class="aotd-badge">3 reactions</span>
   </div>
-  <p class="aotd-summary">Many &quot;uncensored&quot; open-weight models on Hugging Face were never retrained. Someone found one vector...</p>
+  <p class="aotd-summary">A PostgreSQL database rarely stays at the stage where one SQL editor is enough. You add tables and...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23marupxyyz01-how-uncensored-llms&summary=Today%27s%20read%20@%20%22How%20Uncensored%20LLMs%20Are%20Made%3A%20Abliteration%20Explained%20With%20Code%20%28and%20a%20Test%20of%20What%20It%20Breaks%29%22%3A%20Many%20%22uncensored%22%20open-weight%20models%20on%20Hugging%20Face%20were%20never%20retrained.%20Someone%20found%20one%20vector..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23visualeaf-best-postgresql-management&summary=Today%27s%20read%20@%20%228%20Best%20PostgreSQL%20Management%20Tools%202027%3A%20Practical%20Comparison%22%3A%20A%20PostgreSQL%20database%20rarely%20stays%20at%20the%20stage%20where%20one%20SQL%20editor%20is%20enough.%20You%20add%20tables%20and..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22How%20Uncensored%20LLMs%20Are%20Made%3A%20Abliteration%20Explained%20With%20Code%20%28and%20a%20Test%20of%20What%20It%20Breaks%29%22%3A%20Many%20%22uncensored%22%20open-weight%20models%20on%20Hugging%20Face%20were%20never%20retrained.%20Someone%20found%20one%20vector...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23marupxyyz01-how-uncensored-llms"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%228%20Best%20PostgreSQL%20Management%20Tools%202027%3A%20Practical%20Comparison%22%3A%20A%20PostgreSQL%20database%20rarely%20stays%20at%20the%20stage%20where%20one%20SQL%20editor%20is%20enough.%20You%20add%20tables%20and...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23visualeaf-best-postgresql-management"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22How%20Uncensored%20LLMs%20Are%20Made%3A%20Abliteration%20Explained%20With%20Code%20%28and%20a%20Test%20of%20What%20It%20Breaks%29%22%3A%20Many%20%22uncensored%22%20open-weight%20models%20on%20Hugging%20Face%20were%20never%20retrained.%20Someone%20found%20one%20vector...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23marupxyyz01-how-uncensored-llms"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%228%20Best%20PostgreSQL%20Management%20Tools%202027%3A%20Practical%20Comparison%22%3A%20A%20PostgreSQL%20database%20rarely%20stays%20at%20the%20stage%20where%20one%20SQL%20editor%20is%20enough.%20You%20add%20tables%20and...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23visualeaf-best-postgresql-management"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#marupxyyz01-how-uncensored-llms').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#visualeaf-best-postgresql-management').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
@@ -113,7 +113,7 @@ Read the best articles of today, from around the globe, curated at one place for
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
     <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">209 points</span>
+    <span class="aotd-badge">212 points</span>
   </div>
   <p class="aotd-summary">UPDATE:
 
@@ -142,8 +142,41 @@ We are appealing this decision. 🧵
 </div>
 
 
-<div class="aotd-card" id="thijs-status-2132926162313920640">
+<div class="aotd-card" id="artificialanlys-status-2133008110524805444">
   <div class="aotd-rank">Pick #2</div>
+  <a class="aotd-title" href="https://twitter.com/ArtificialAnlys/status/2133008110524805444" target="_blank" rel="noopener">
+    New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">43 points</span>
+  </div>
+  <p class="aotd-summary">DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model
+
+Results are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit.
+
+DeepSeek self-r…</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23artificialanlys-status-2133008110524805444&summary=Today%27s%20read%20@%20%22New%20DeepSeek%20Flash%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%22%3A%20DeepSeek%20V4.1%20Flash%201214%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%20to%2049%2C%20level%20with%20Kimi%20K3.1%20Pro%20as%20the%20top%20open%20weights%20model%0A%0AResults%20are%20for%20max%20effort%20in%20DeepSeek%20Harness%20%28DSH%29.%20DSH%20compacts%20long%20conversations%2C%20so%20no%20attempt%20hit%20the%201M%20token%20context%20limit.%0A%0ADeepSeek%20self-r%E2%80%A6"
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22New%20DeepSeek%20Flash%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%22%3A%20DeepSeek%20V4.1%20Flash%201214%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%20to%2049%2C%20level%20with%20Kimi%20K3.1%20Pro%20as%20the%20top%20open%20weights%20model%0A%0AResults%20are%20for%20max%20effort%20in%20DeepSeek%20Harness%20%28DSH%29.%20DSH%20compacts%20long%20conversations%2C%20so%20no%20attempt%20hit%20the%201M%20token%20context%20limit.%0A%0ADeepSeek%20self-r%E2%80%A6&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23artificialanlys-status-2133008110524805444"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22New%20DeepSeek%20Flash%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%22%3A%20DeepSeek%20V4.1%20Flash%201214%20gains%2012%20points%20on%20the%20Artificial%20Analysis%20Coding%20Agent%20Index%20to%2049%2C%20level%20with%20Kimi%20K3.1%20Pro%20as%20the%20top%20open%20weights%20model%0A%0AResults%20are%20for%20max%20effort%20in%20DeepSeek%20Harness%20%28DSH%29.%20DSH%20compacts%20long%20conversations%2C%20so%20no%20attempt%20hit%20the%201M%20token%20context%20limit.%0A%0ADeepSeek%20self-r%E2%80%A6%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23artificialanlys-status-2133008110524805444"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#artificialanlys-status-2133008110524805444').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="thijs-status-2132926162313920640">
+  <div class="aotd-rank">Pick #3</div>
   <a class="aotd-title" href="https://twitter.com/thijs/status/2132926162313920640" target="_blank" rel="noopener">
     GPT 6.3 Astra can reconstruct shredded documents
   </a>
@@ -175,46 +208,46 @@ it had no prior context on the documents, or even how many!</p>
 </div>
 
 
-<div class="aotd-card" id="xbox-app">
-  <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://labs.xbox.com/xbox-pc-app/" target="_blank" rel="noopener">
-    Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory
+## Programming { #programming }
+
+<div class="aotd-card" id="maksim_romanov-wanted-understand-frame">
+  <div class="aotd-rank">Pick #1</div>
+  <a class="aotd-title" href="https://dev.to/maksim_romanov/i-wanted-to-understand-frame-generation-so-i-built-one-for-my-steam-deck-4lcg" target="_blank" rel="noopener">
+    How frame generation works, from building one for my Steam Deck
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">21 points</span>
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">3 min read</span>
+    <span class="aotd-badge">39 reactions</span>
   </div>
-  <p class="aotd-summary">The XBOX PC app, rewritten in Rust and available for XBOX Insiders to try today. Up to 60% faster to load and up to 70% less memory.</p>
+  <p class="aotd-summary">I moved to Spain a while ago, and the only gaming machine I have here is a Steam Deck. I played Red...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23xbox-app&summary=Today%27s%20read%20@%20%22Microsoft%20rewrote%20Xbox%20app%20in%20Rust%2C%2060%25%20faster%20startup%20and%2070%25%20less%20memory%22%3A%20The%20XBOX%20PC%20app%2C%20rewritten%20in%20Rust%20and%20available%20for%20XBOX%20Insiders%20to%20try%20today.%20Up%20to%2060%25%20faster%20to%20load%20and%20up%20to%2070%25%20less%20memory."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23maksim_romanov-wanted-understand-frame&summary=Today%27s%20read%20@%20%22How%20frame%20generation%20works%2C%20from%20building%20one%20for%20my%20Steam%20Deck%22%3A%20I%20moved%20to%20Spain%20a%20while%20ago%2C%20and%20the%20only%20gaming%20machine%20I%20have%20here%20is%20a%20Steam%20Deck.%20I%20played%20Red..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Microsoft%20rewrote%20Xbox%20app%20in%20Rust%2C%2060%25%20faster%20startup%20and%2070%25%20less%20memory%22%3A%20The%20XBOX%20PC%20app%2C%20rewritten%20in%20Rust%20and%20available%20for%20XBOX%20Insiders%20to%20try%20today.%20Up%20to%2060%25%20faster%20to%20load%20and%20up%20to%2070%25%20less%20memory.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23xbox-app"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22How%20frame%20generation%20works%2C%20from%20building%20one%20for%20my%20Steam%20Deck%22%3A%20I%20moved%20to%20Spain%20a%20while%20ago%2C%20and%20the%20only%20gaming%20machine%20I%20have%20here%20is%20a%20Steam%20Deck.%20I%20played%20Red...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23maksim_romanov-wanted-understand-frame"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Microsoft%20rewrote%20Xbox%20app%20in%20Rust%2C%2060%25%20faster%20startup%20and%2070%25%20less%20memory%22%3A%20The%20XBOX%20PC%20app%2C%20rewritten%20in%20Rust%20and%20available%20for%20XBOX%20Insiders%20to%20try%20today.%20Up%20to%2060%25%20faster%20to%20load%20and%20up%20to%2070%25%20less%20memory.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23xbox-app"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22How%20frame%20generation%20works%2C%20from%20building%20one%20for%20my%20Steam%20Deck%22%3A%20I%20moved%20to%20Spain%20a%20while%20ago%2C%20and%20the%20only%20gaming%20machine%20I%20have%20here%20is%20a%20Steam%20Deck.%20I%20played%20Red...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23maksim_romanov-wanted-understand-frame"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#xbox-app').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#maksim_romanov-wanted-understand-frame').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-## Programming { #programming }
-
 <div class="aotd-card" id="protect-open-models">
-  <div class="aotd-rank">Pick #1</div>
+  <div class="aotd-rank">Pick #2</div>
   <a class="aotd-title" href="https://openintelligence.foundation/protect-open-models/" target="_blank" rel="noopener">
     We call upon Congress to protect open source and open-weight A.I.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
     <span class="aotd-badge">4 min read</span>
-    <span class="aotd-badge">768 points</span>
+    <span class="aotd-badge">869 points</span>
   </div>
   <p class="aotd-summary">Read this Hacker News article from openintelligence.foundation.</p>
   <div class="aotd-share">
@@ -235,65 +268,37 @@ it had no prior context on the documents, or even how many!</p>
 </div>
 
 
-<div class="aotd-card" id="undertone">
-  <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://sparkyniner.github.io/undertone/" target="_blank" rel="noopener">
-    Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">49 points</span>
-  </div>
-  <p class="aotd-summary">Open this page on two devices and send a text through the air using just the speakers and microphones.</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23undertone&summary=Today%27s%20read%20@%20%22Show%20HN%3A%20Undertone%20%E2%80%93%20Offline%20encrypted%20messaging%20using%20near-ultrasonic%20sound%22%3A%20Open%20this%20page%20on%20two%20devices%20and%20send%20a%20text%20through%20the%20air%20using%20just%20the%20speakers%20and%20microphones."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Show%20HN%3A%20Undertone%20%E2%80%93%20Offline%20encrypted%20messaging%20using%20near-ultrasonic%20sound%22%3A%20Open%20this%20page%20on%20two%20devices%20and%20send%20a%20text%20through%20the%20air%20using%20just%20the%20speakers%20and%20microphones.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23undertone"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Show%20HN%3A%20Undertone%20%E2%80%93%20Offline%20encrypted%20messaging%20using%20near-ultrasonic%20sound%22%3A%20Open%20this%20page%20on%20two%20devices%20and%20send%20a%20text%20through%20the%20air%20using%20just%20the%20speakers%20and%20microphones.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23undertone"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#undertone').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="lymvista-deskdive">
+<div class="aotd-card" id="necoz-show-dev-building">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">
-    Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive
+  <a class="aotd-title" href="https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79" target="_blank" rel="noopener">
+    Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights &amp; Live Sandboxes (PART: 2)
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">26 points</span>
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">2 min read</span>
+    <span class="aotd-badge">28 reactions</span>
   </div>
-  <p class="aotd-summary">Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. - lymvista/DeskDive</p>
+  <p class="aotd-summary">Part 2 of the RepoChronology series: building an interactive pan/zoom/drag Architecture Graph, Guided Code Spotlights, Annotated Diffs, and Director&#x27;s Commentary.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23lymvista-deskdive&summary=Today%27s%20read%20@%20%22Show%20HN%3A%20DeskDive%20%E2%80%93%2016%20MB%20Rust%20open-source%20alternative%20to%20OpenAI%20Skydive%22%3A%20Open-source%2016%20MB%20Rust%20alternative%20to%20OpenAI%20Skydive%20for%20Linux%2C%20Windows%20%26%20macOS.%20%3C6%20ms%20capture%2C%20DeepSeek%20/%20Gemini%20Live%20/%20Ollama%20/%20any%20model%20%2B%20stdio%20MCP.%20-%20lymvista/DeskDive"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23necoz-show-dev-building&summary=Today%27s%20read%20@%20%22Show%20DEV%3A%20Building%20RepoChronology%20%E2%80%94%20Interactive%20Architecture%20Graphs%2C%20Guided%20Spotlights%20%26%20Live%20Sandboxes%20%28PART%3A%202%29%22%3A%20Part%202%20of%20the%20RepoChronology%20series%3A%20building%20an%20interactive%20pan/zoom/drag%20Architecture%20Graph%2C%20Guided%20Code%20Spotlights%2C%20Annotated%20Diffs%2C%20and%20Director%27s%20Commentary."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Show%20HN%3A%20DeskDive%20%E2%80%93%2016%20MB%20Rust%20open-source%20alternative%20to%20OpenAI%20Skydive%22%3A%20Open-source%2016%20MB%20Rust%20alternative%20to%20OpenAI%20Skydive%20for%20Linux%2C%20Windows%20%26%20macOS.%20%3C6%20ms%20capture%2C%20DeepSeek%20/%20Gemini%20Live%20/%20Ollama%20/%20any%20model%20%2B%20stdio%20MCP.%20-%20lymvista/DeskDive&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23lymvista-deskdive"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Show%20DEV%3A%20Building%20RepoChronology%20%E2%80%94%20Interactive%20Architecture%20Graphs%2C%20Guided%20Spotlights%20%26%20Live%20Sandboxes%20%28PART%3A%202%29%22%3A%20Part%202%20of%20the%20RepoChronology%20series%3A%20building%20an%20interactive%20pan/zoom/drag%20Architecture%20Graph%2C%20Guided%20Code%20Spotlights%2C%20Annotated%20Diffs%2C%20and%20Director%27s%20Commentary.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23necoz-show-dev-building"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Show%20HN%3A%20DeskDive%20%E2%80%93%2016%20MB%20Rust%20open-source%20alternative%20to%20OpenAI%20Skydive%22%3A%20Open-source%2016%20MB%20Rust%20alternative%20to%20OpenAI%20Skydive%20for%20Linux%2C%20Windows%20%26%20macOS.%20%3C6%20ms%20capture%2C%20DeepSeek%20/%20Gemini%20Live%20/%20Ollama%20/%20any%20model%20%2B%20stdio%20MCP.%20-%20lymvista/DeskDive%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23lymvista-deskdive"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Show%20DEV%3A%20Building%20RepoChronology%20%E2%80%94%20Interactive%20Architecture%20Graphs%2C%20Guided%20Spotlights%20%26%20Live%20Sandboxes%20%28PART%3A%202%29%22%3A%20Part%202%20of%20the%20RepoChronology%20series%3A%20building%20an%20interactive%20pan/zoom/drag%20Architecture%20Graph%2C%20Guided%20Code%20Spotlights%2C%20Annotated%20Diffs%2C%20and%20Director%27s%20Commentary.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-16/%23necoz-show-dev-building"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#lymvista-deskdive').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-16/#necoz-show-dev-building').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-footer" markdown="1">
-Auto-generated by Article-of-the-Day.bot on 16-Dec-2026 at 14:44 IST &nbsp;·&nbsp;
+Auto-generated by Article-of-the-Day.bot on 16-Dec-2026 at 17:19 IST &nbsp;·&nbsp;
 [View archive →](archive.md)
 </div>
 
