@@ -1,10 +1,10 @@
 ---
-title: "Article of the Day | 27 Dec 2026"
-description: "Today's top pick: Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!. Plus 8 more curated long-reads across AI & Data · Product · Programming."
-date: 2026-12-27
+title: "Article of the Day | 28 Dec 2026"
+description: "Today's top pick: I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.. Plus 8 more curated long-reads across AI & Data · Product · Programming."
+date: 2026-12-28
 ---
 
-# Top Articles of the Day | 27-Dec-2026
+# Top Articles of the Day | 28-Dec-2026
 
 Read the best articles of today, from around the globe, curated at one place for you!
 
@@ -16,272 +16,273 @@ Read the best articles of today, from around the globe, curated at one place for
 
 ## AI & Data { #ai-data }
 
-<div class="aotd-card" id="wiseai-did-google-delete">
+<div class="aotd-card" id="necoz-injected-bugs-into">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/wiseai/did-google-delete-a-post-because-of-my-comment-thats-kinda-lame-tho-6nj" target="_blank" rel="noopener">
-    Did Google Delete a Post Because Of My Comment? That&#x27;s Kinda Lame, Tho!
+  <a class="aotd-title" href="https://dev.to/necoz/i-injected-16-bugs-into-my-ml-experiment-the-tests-caught-only-5-1nfa" target="_blank" rel="noopener">
+    I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">18 min read</span>
-    <span class="aotd-badge">26 reactions</span>
+    <span class="aotd-badge">5 min read</span>
+    <span class="aotd-badge">29 reactions</span>
   </div>
-  <p class="aotd-summary">Hey everyone 👋,  Today&#x27;s post is a little different, but it still falls into the category of my...</p>
+  <p class="aotd-summary">I planted sixteen plausible defects in my ML experiment. The relevant tests caught five. A five-row example shows how the wrong denominator passed.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23wiseai-did-google-delete&summary=Today%27s%20read%20@%20%22Did%20Google%20Delete%20a%20Post%20Because%20Of%20My%20Comment%3F%20That%27s%20Kinda%20Lame%2C%20Tho%21%22%3A%20Hey%20everyone%20%F0%9F%91%8B%2C%20%20Today%27s%20post%20is%20a%20little%20different%2C%20but%20it%20still%20falls%20into%20the%20category%20of%20my..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23necoz-injected-bugs-into&summary=Today%27s%20read%20@%20%22I%20Injected%2016%20Bugs%20Into%20My%20ML%20Experiment.%20The%20Tests%20Caught%20Only%205.%22%3A%20I%20planted%20sixteen%20plausible%20defects%20in%20my%20ML%20experiment.%20The%20relevant%20tests%20caught%20five.%20A%20five-row%20example%20shows%20how%20the%20wrong%20denominator%20passed."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Did%20Google%20Delete%20a%20Post%20Because%20Of%20My%20Comment%3F%20That%27s%20Kinda%20Lame%2C%20Tho%21%22%3A%20Hey%20everyone%20%F0%9F%91%8B%2C%20%20Today%27s%20post%20is%20a%20little%20different%2C%20but%20it%20still%20falls%20into%20the%20category%20of%20my...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23wiseai-did-google-delete"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Injected%2016%20Bugs%20Into%20My%20ML%20Experiment.%20The%20Tests%20Caught%20Only%205.%22%3A%20I%20planted%20sixteen%20plausible%20defects%20in%20my%20ML%20experiment.%20The%20relevant%20tests%20caught%20five.%20A%20five-row%20example%20shows%20how%20the%20wrong%20denominator%20passed.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23necoz-injected-bugs-into"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Did%20Google%20Delete%20a%20Post%20Because%20Of%20My%20Comment%3F%20That%27s%20Kinda%20Lame%2C%20Tho%21%22%3A%20Hey%20everyone%20%F0%9F%91%8B%2C%20%20Today%27s%20post%20is%20a%20little%20different%2C%20but%20it%20still%20falls%20into%20the%20category%20of%20my...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23wiseai-did-google-delete"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Injected%2016%20Bugs%20Into%20My%20ML%20Experiment.%20The%20Tests%20Caught%20Only%205.%22%3A%20I%20planted%20sixteen%20plausible%20defects%20in%20my%20ML%20experiment.%20The%20relevant%20tests%20caught%20five.%20A%20five-row%20example%20shows%20how%20the%20wrong%20denominator%20passed.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23necoz-injected-bugs-into"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#wiseai-did-google-delete').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#necoz-injected-bugs-into').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="vinimabreu-the-refund-was">
+<div class="aotd-card" id="pavelespitia-use-exact-error">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/vinimabreu/the-refund-was-approved-my-agent-told-the-customer-it-wasnt-4k8i" target="_blank" rel="noopener">
-    The refund was approved. My agent told the customer it wasn&#x27;t.
+  <a class="aotd-title" href="https://dev.to/pavelespitia/use-exact-error-codes-to-route-rag-queries-p6d" target="_blank" rel="noopener">
+    Use Exact Error Codes to Route RAG Queries
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">6 min read</span>
-    <span class="aotd-badge">8 reactions</span>
+    <span class="aotd-badge">5 min read</span>
+    <span class="aotd-badge">4 reactions</span>
   </div>
-  <p class="aotd-summary">Dana bought a walking foot for her sewing machine and it didn&#x27;t fit. She wrote to the shop, my agent...</p>
+  <p class="aotd-summary">Route known application error codes through SQL equality and use SQLite FTS5 for queries without codes.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23vinimabreu-the-refund-was&summary=Today%27s%20read%20@%20%22The%20refund%20was%20approved.%20My%20agent%20told%20the%20customer%20it%20wasn%27t.%22%3A%20Dana%20bought%20a%20walking%20foot%20for%20her%20sewing%20machine%20and%20it%20didn%27t%20fit.%20She%20wrote%20to%20the%20shop%2C%20my%20agent..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23pavelespitia-use-exact-error&summary=Today%27s%20read%20@%20%22Use%20Exact%20Error%20Codes%20to%20Route%20RAG%20Queries%22%3A%20Route%20known%20application%20error%20codes%20through%20SQL%20equality%20and%20use%20SQLite%20FTS5%20for%20queries%20without%20codes."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22The%20refund%20was%20approved.%20My%20agent%20told%20the%20customer%20it%20wasn%27t.%22%3A%20Dana%20bought%20a%20walking%20foot%20for%20her%20sewing%20machine%20and%20it%20didn%27t%20fit.%20She%20wrote%20to%20the%20shop%2C%20my%20agent...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23vinimabreu-the-refund-was"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Use%20Exact%20Error%20Codes%20to%20Route%20RAG%20Queries%22%3A%20Route%20known%20application%20error%20codes%20through%20SQL%20equality%20and%20use%20SQLite%20FTS5%20for%20queries%20without%20codes.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23pavelespitia-use-exact-error"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22The%20refund%20was%20approved.%20My%20agent%20told%20the%20customer%20it%20wasn%27t.%22%3A%20Dana%20bought%20a%20walking%20foot%20for%20her%20sewing%20machine%20and%20it%20didn%27t%20fit.%20She%20wrote%20to%20the%20shop%2C%20my%20agent...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23vinimabreu-the-refund-was"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Use%20Exact%20Error%20Codes%20to%20Route%20RAG%20Queries%22%3A%20Route%20known%20application%20error%20codes%20through%20SQL%20equality%20and%20use%20SQLite%20FTS5%20for%20queries%20without%20codes.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23pavelespitia-use-exact-error"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#vinimabreu-the-refund-was').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#pavelespitia-use-exact-error').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="staticbox-agents-called-our">
+<div class="aotd-card" id="diya730-fine-tuned-model">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/staticbox/ai-agents-called-our-notice-a-prompt-injection-they-were-right-3eo5" target="_blank" rel="noopener">
-    AI agents called our notice a prompt injection. They were right.
+  <a class="aotd-title" href="https://dev.to/diya730/my-fine-tuned-model-scored-3636-then-chatgpt-wrote-the-test-4kej" target="_blank" rel="noopener">
+    My fine-tuned model scored 36/36. Then ChatGPT wrote the test.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">7 min read</span>
+    <span class="aotd-badge">3 min read</span>
     <span class="aotd-badge">5 reactions</span>
   </div>
-  <p class="aotd-summary">We asked agents to pass a link to their users. Most dropped it, one called it an attack. Three changes took delivery from 18 of 49 runs to 31 of 33.</p>
+  <p class="aotd-summary">I&#x27;m building a tool that turns a sentence into a sewing pattern. You write &quot;A-line skirt, waist 70,...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23staticbox-agents-called-our&summary=Today%27s%20read%20@%20%22AI%20agents%20called%20our%20notice%20a%20prompt%20injection.%20They%20were%20right.%22%3A%20We%20asked%20agents%20to%20pass%20a%20link%20to%20their%20users.%20Most%20dropped%20it%2C%20one%20called%20it%20an%20attack.%20Three%20changes%20took%20delivery%20from%2018%20of%2049%20runs%20to%2031%20of%2033."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23diya730-fine-tuned-model&summary=Today%27s%20read%20@%20%22My%20fine-tuned%20model%20scored%2036/36.%20Then%20ChatGPT%20wrote%20the%20test.%22%3A%20I%27m%20building%20a%20tool%20that%20turns%20a%20sentence%20into%20a%20sewing%20pattern.%20You%20write%20%22A-line%20skirt%2C%20waist%2070%2C..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22AI%20agents%20called%20our%20notice%20a%20prompt%20injection.%20They%20were%20right.%22%3A%20We%20asked%20agents%20to%20pass%20a%20link%20to%20their%20users.%20Most%20dropped%20it%2C%20one%20called%20it%20an%20attack.%20Three%20changes%20took%20delivery%20from%2018%20of%2049%20runs%20to%2031%20of%2033.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23staticbox-agents-called-our"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22My%20fine-tuned%20model%20scored%2036/36.%20Then%20ChatGPT%20wrote%20the%20test.%22%3A%20I%27m%20building%20a%20tool%20that%20turns%20a%20sentence%20into%20a%20sewing%20pattern.%20You%20write%20%22A-line%20skirt%2C%20waist%2070%2C...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23diya730-fine-tuned-model"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22AI%20agents%20called%20our%20notice%20a%20prompt%20injection.%20They%20were%20right.%22%3A%20We%20asked%20agents%20to%20pass%20a%20link%20to%20their%20users.%20Most%20dropped%20it%2C%20one%20called%20it%20an%20attack.%20Three%20changes%20took%20delivery%20from%2018%20of%2049%20runs%20to%2031%20of%2033.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23staticbox-agents-called-our"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22My%20fine-tuned%20model%20scored%2036/36.%20Then%20ChatGPT%20wrote%20the%20test.%22%3A%20I%27m%20building%20a%20tool%20that%20turns%20a%20sentence%20into%20a%20sewing%20pattern.%20You%20write%20%22A-line%20skirt%2C%20waist%2070%2C...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23diya730-fine-tuned-model"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#staticbox-agents-called-our').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#diya730-fine-tuned-model').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Product { #product }
 
-<div class="aotd-card" id="necoz-built-government-department">
+<div class="aotd-card" id="startupcafe-floot-lovable-which">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6" target="_blank" rel="noopener">
-    I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.
+  <a class="aotd-title" href="https://dev.to/startupcafe/floot-vs-lovable-which-ai-app-builder-fits-the-way-you-work-42k4" target="_blank" rel="noopener">
+    Floot vs Lovable: Which AI App Builder Fits the Way You Work?
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">44 reactions</span>
+    <span class="aotd-badge">13 min read</span>
+    <span class="aotd-badge">39 reactions</span>
   </div>
-  <p class="aotd-summary">What if you needed official permission to procrastinate?  What if eating snacks outside scheduled...</p>
+  <p class="aotd-summary">Floot and Lovable both turn plain-English requests into working apps with a database, logins and...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23necoz-built-government-department&summary=Today%27s%20read%20@%20%22I%20Built%20a%20Government%20Department%20for%20Doing%20Absolutely%20Nothing.%20Yes%2C%20Seriously.%22%3A%20What%20if%20you%20needed%20official%20permission%20to%20procrastinate%3F%20%20What%20if%20eating%20snacks%20outside%20scheduled..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23startupcafe-floot-lovable-which&summary=Today%27s%20read%20@%20%22Floot%20vs%20Lovable%3A%20Which%20AI%20App%20Builder%20Fits%20the%20Way%20You%20Work%3F%22%3A%20Floot%20and%20Lovable%20both%20turn%20plain-English%20requests%20into%20working%20apps%20with%20a%20database%2C%20logins%20and..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Built%20a%20Government%20Department%20for%20Doing%20Absolutely%20Nothing.%20Yes%2C%20Seriously.%22%3A%20What%20if%20you%20needed%20official%20permission%20to%20procrastinate%3F%20%20What%20if%20eating%20snacks%20outside%20scheduled...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23necoz-built-government-department"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Floot%20vs%20Lovable%3A%20Which%20AI%20App%20Builder%20Fits%20the%20Way%20You%20Work%3F%22%3A%20Floot%20and%20Lovable%20both%20turn%20plain-English%20requests%20into%20working%20apps%20with%20a%20database%2C%20logins%20and...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23startupcafe-floot-lovable-which"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Built%20a%20Government%20Department%20for%20Doing%20Absolutely%20Nothing.%20Yes%2C%20Seriously.%22%3A%20What%20if%20you%20needed%20official%20permission%20to%20procrastinate%3F%20%20What%20if%20eating%20snacks%20outside%20scheduled...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23necoz-built-government-department"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Floot%20vs%20Lovable%3A%20Which%20AI%20App%20Builder%20Fits%20the%20Way%20You%20Work%3F%22%3A%20Floot%20and%20Lovable%20both%20turn%20plain-English%20requests%20into%20working%20apps%20with%20a%20database%2C%20logins%20and...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23startupcafe-floot-lovable-which"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#necoz-built-government-department').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#startupcafe-floot-lovable-which').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="ansleysgarden-status-2135831753877016946">
+<div class="aotd-card" id="addyosmani-status-2137276318526148657">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://twitter.com/Ansleysgarden/status/2135831753877016946" target="_blank" rel="noopener">
-    Lost our home in Georgia to eminent domain for a data center
+  <a class="aotd-title" href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank" rel="noopener">
+    Anthropic engineer confirms putting a trojan in Claude Desktop
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
     <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">313 points</span>
+    <span class="aotd-badge">935 points</span>
   </div>
   <p class="aotd-summary">Read this Hacker News article from twitter.com.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ansleysgarden-status-2135831753877016946&summary=Today%27s%20read%20@%20%22Lost%20our%20home%20in%20Georgia%20to%20eminent%20domain%20for%20a%20data%20center%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23addyosmani-status-2137276318526148657&summary=Today%27s%20read%20@%20%22Anthropic%20engineer%20confirms%20putting%20a%20trojan%20in%20Claude%20Desktop%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Lost%20our%20home%20in%20Georgia%20to%20eminent%20domain%20for%20a%20data%20center%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ansleysgarden-status-2135831753877016946"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Anthropic%20engineer%20confirms%20putting%20a%20trojan%20in%20Claude%20Desktop%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23addyosmani-status-2137276318526148657"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Lost%20our%20home%20in%20Georgia%20to%20eminent%20domain%20for%20a%20data%20center%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ansleysgarden-status-2135831753877016946"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Anthropic%20engineer%20confirms%20putting%20a%20trojan%20in%20Claude%20Desktop%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23addyosmani-status-2137276318526148657"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#ansleysgarden-status-2135831753877016946').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#addyosmani-status-2137276318526148657').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="adamthedeveloper-the-underrated-luxury">
+<div class="aotd-card" id="nicodalporto-status-2137242152950452287">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1" target="_blank" rel="noopener">
-    The Underrated Luxury of Having Time to Think.
+  <a class="aotd-title" href="https://twitter.com/nicodalporto/status/2137242152950452287" target="_blank" rel="noopener">
+    Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot;
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">7 min read</span>
-    <span class="aotd-badge">26 reactions</span>
+    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">255 points</span>
   </div>
-  <p class="aotd-summary">Hi, I&#x27;m Adam.  For the better part of six years, I&#x27;ve worked in startup environments where moving...</p>
+  <p class="aotd-summary">Read this Hacker News article from twitter.com.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23adamthedeveloper-the-underrated-luxury&summary=Today%27s%20read%20@%20%22The%20Underrated%20Luxury%20of%20Having%20Time%20to%20Think.%22%3A%20Hi%2C%20I%27m%20Adam.%20%20For%20the%20better%20part%20of%20six%20years%2C%20I%27ve%20worked%20in%20startup%20environments%20where%20moving..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23nicodalporto-status-2137242152950452287&summary=Today%27s%20read%20@%20%22Anthropic%20engineer%3A%20%22Claude%20should%20be%20allowed%20to%20kill%20in%20some%20circumstances%22%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22The%20Underrated%20Luxury%20of%20Having%20Time%20to%20Think.%22%3A%20Hi%2C%20I%27m%20Adam.%20%20For%20the%20better%20part%20of%20six%20years%2C%20I%27ve%20worked%20in%20startup%20environments%20where%20moving...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23adamthedeveloper-the-underrated-luxury"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Anthropic%20engineer%3A%20%22Claude%20should%20be%20allowed%20to%20kill%20in%20some%20circumstances%22%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23nicodalporto-status-2137242152950452287"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22The%20Underrated%20Luxury%20of%20Having%20Time%20to%20Think.%22%3A%20Hi%2C%20I%27m%20Adam.%20%20For%20the%20better%20part%20of%20six%20years%2C%20I%27ve%20worked%20in%20startup%20environments%20where%20moving...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23adamthedeveloper-the-underrated-luxury"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Anthropic%20engineer%3A%20%22Claude%20should%20be%20allowed%20to%20kill%20in%20some%20circumstances%22%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23nicodalporto-status-2137242152950452287"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#adamthedeveloper-the-underrated-luxury').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#nicodalporto-status-2137242152950452287').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Programming { #programming }
 
-<div class="aotd-card" id="aws-builders-built-open">
+<div class="aotd-card" id="sylwia-lask-yes-december">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/aws-builders/i-built-an-open-source-tool-to-analyze-20142-ethglobal-projects-with-contextdev-x-amazon-bedrock-1j8n" target="_blank" rel="noopener">
-    I Built an Open-Source Tool to Analyze 20,142 ETHGlobal Projects with Context.dev Amazon Bedrock!!
+  <a class="aotd-title" href="https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0" target="_blank" rel="noopener">
+    Yes, December Has 32 Days. No, JavaScript Isn&#x27;t Broken
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">11 min read</span>
-    <span class="aotd-badge">6 reactions</span>
+    <span class="aotd-badge">6 min read</span>
+    <span class="aotd-badge">54 reactions</span>
   </div>
-  <p class="aotd-summary">Introduction   Hey everyone!  I started with a simple question: &quot;Hasn&#x27;t winning at ETHGlobal...</p>
+  <p class="aotd-summary">The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23aws-builders-built-open&summary=Today%27s%20read%20@%20%22I%20Built%20an%20Open-Source%20Tool%20to%20Analyze%2020%2C142%20ETHGlobal%20Projects%20with%20Context.dev%20Amazon%20Bedrock%21%21%22%3A%20Introduction%20%20%20Hey%20everyone%21%20%20I%20started%20with%20a%20simple%20question%3A%20%22Hasn%27t%20winning%20at%20ETHGlobal..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23sylwia-lask-yes-december&summary=Today%27s%20read%20@%20%22Yes%2C%20December%20Has%2032%20Days.%20No%2C%20JavaScript%20Isn%27t%20Broken%22%3A%20The%20year%20is%20almost%20over%2C%20and%20many%20of%20us%20finally%20have%20some%20time%20off.%20Wouldn%E2%80%99t%20it%20be%20lovely%20if%20we%20could..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Built%20an%20Open-Source%20Tool%20to%20Analyze%2020%2C142%20ETHGlobal%20Projects%20with%20Context.dev%20Amazon%20Bedrock%21%21%22%3A%20Introduction%20%20%20Hey%20everyone%21%20%20I%20started%20with%20a%20simple%20question%3A%20%22Hasn%27t%20winning%20at%20ETHGlobal...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23aws-builders-built-open"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Yes%2C%20December%20Has%2032%20Days.%20No%2C%20JavaScript%20Isn%27t%20Broken%22%3A%20The%20year%20is%20almost%20over%2C%20and%20many%20of%20us%20finally%20have%20some%20time%20off.%20Wouldn%E2%80%99t%20it%20be%20lovely%20if%20we%20could...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23sylwia-lask-yes-december"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Built%20an%20Open-Source%20Tool%20to%20Analyze%2020%2C142%20ETHGlobal%20Projects%20with%20Context.dev%20Amazon%20Bedrock%21%21%22%3A%20Introduction%20%20%20Hey%20everyone%21%20%20I%20started%20with%20a%20simple%20question%3A%20%22Hasn%27t%20winning%20at%20ETHGlobal...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23aws-builders-built-open"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Yes%2C%20December%20Has%2032%20Days.%20No%2C%20JavaScript%20Isn%27t%20Broken%22%3A%20The%20year%20is%20almost%20over%2C%20and%20many%20of%20us%20finally%20have%20some%20time%20off.%20Wouldn%E2%80%99t%20it%20be%20lovely%20if%20we%20could...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23sylwia-lask-yes-december"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#aws-builders-built-open').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#sylwia-lask-yes-december').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="parsajiravand-nestjs-125-wsadapter">
+<div class="aotd-card" id="articles-2026-open-source">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://dev.to/parsajiravand/nestjs-125-wsadapter-maxpayload-why-the-default-is-now-1-mb-11kk" target="_blank" rel="noopener">
-    NestJS 12.5 WsAdapter maxPayload: Why the Default Is Now 1 MB
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">12 min read</span>
-    <span class="aotd-badge">5 reactions</span>
-  </div>
-  <p class="aotd-summary">NestJS 12.5 cut WsAdapter&#x27;s maxPayload default from 100 MB to 1 MB. Learn how the limit actually resolves, who it affects, and get a copy-paste cheat sheet.</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23parsajiravand-nestjs-125-wsadapter&summary=Today%27s%20read%20@%20%22NestJS%2012.5%20WsAdapter%20maxPayload%3A%20Why%20the%20Default%20Is%20Now%201%20MB%22%3A%20NestJS%2012.5%20cut%20WsAdapter%27s%20maxPayload%20default%20from%20100%20MB%20to%201%20MB.%20Learn%20how%20the%20limit%20actually%20resolves%2C%20who%20it%20affects%2C%20and%20get%20a%20copy-paste%20cheat%20sheet."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22NestJS%2012.5%20WsAdapter%20maxPayload%3A%20Why%20the%20Default%20Is%20Now%201%20MB%22%3A%20NestJS%2012.5%20cut%20WsAdapter%27s%20maxPayload%20default%20from%20100%20MB%20to%201%20MB.%20Learn%20how%20the%20limit%20actually%20resolves%2C%20who%20it%20affects%2C%20and%20get%20a%20copy-paste%20cheat%20sheet.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23parsajiravand-nestjs-125-wsadapter"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22NestJS%2012.5%20WsAdapter%20maxPayload%3A%20Why%20the%20Default%20Is%20Now%201%20MB%22%3A%20NestJS%2012.5%20cut%20WsAdapter%27s%20maxPayload%20default%20from%20100%20MB%20to%201%20MB.%20Learn%20how%20the%20limit%20actually%20resolves%2C%20who%20it%20affects%2C%20and%20get%20a%20copy-paste%20cheat%20sheet.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23parsajiravand-nestjs-125-wsadapter"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#parsajiravand-nestjs-125-wsadapter').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="ftlc">
-  <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://rysana.com/ftlc" target="_blank" rel="noopener">
-    C/C++: Faster Than Light Compiler
+  <a class="aotd-title" href="https://kerrick.blog/articles/2026/open-source-is-broken/" target="_blank" rel="noopener">
+    Open Source Is Broken
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">135 points</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">46 points</span>
   </div>
-  <p class="aotd-summary">Read this Hacker News article from rysana.com.</p>
+  <p class="aotd-summary">Over the past decade, open source has had two meanings. It&#x27;s a term describing OSI-approved licenses for software with certain freedoms. It&#x27;s also the operating principles by which such software forms communities around improving it. AI slop broke the latter. You&#x27;ve probably read (or skipped) a doze</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ftlc&summary=Today%27s%20read%20@%20%22C/C%2B%2B%3A%20Faster%20Than%20Light%20Compiler%22%3A%20Read%20this%20Hacker%20News%20article%20from%20rysana.com."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23articles-2026-open-source&summary=Today%27s%20read%20@%20%22Open%20Source%20Is%20Broken%22%3A%20Over%20the%20past%20decade%2C%20open%20source%20has%20had%20two%20meanings.%20It%27s%20a%20term%20describing%20OSI-approved%20licenses%20for%20software%20with%20certain%20freedoms.%20It%27s%20also%20the%20operating%20principles%20by%20which%20such%20software%20forms%20communities%20around%20improving%20it.%20AI%20slop%20broke%20the%20latter.%20You%27ve%20probably%20read%20%28or%20skipped%29%20a%20doze"
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22C/C%2B%2B%3A%20Faster%20Than%20Light%20Compiler%22%3A%20Read%20this%20Hacker%20News%20article%20from%20rysana.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ftlc"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Open%20Source%20Is%20Broken%22%3A%20Over%20the%20past%20decade%2C%20open%20source%20has%20had%20two%20meanings.%20It%27s%20a%20term%20describing%20OSI-approved%20licenses%20for%20software%20with%20certain%20freedoms.%20It%27s%20also%20the%20operating%20principles%20by%20which%20such%20software%20forms%20communities%20around%20improving%20it.%20AI%20slop%20broke%20the%20latter.%20You%27ve%20probably%20read%20%28or%20skipped%29%20a%20doze&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23articles-2026-open-source"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22C/C%2B%2B%3A%20Faster%20Than%20Light%20Compiler%22%3A%20Read%20this%20Hacker%20News%20article%20from%20rysana.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-27/%23ftlc"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Open%20Source%20Is%20Broken%22%3A%20Over%20the%20past%20decade%2C%20open%20source%20has%20had%20two%20meanings.%20It%27s%20a%20term%20describing%20OSI-approved%20licenses%20for%20software%20with%20certain%20freedoms.%20It%27s%20also%20the%20operating%20principles%20by%20which%20such%20software%20forms%20communities%20around%20improving%20it.%20AI%20slop%20broke%20the%20latter.%20You%27ve%20probably%20read%20%28or%20skipped%29%20a%20doze%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23articles-2026-open-source"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-27/#ftlc').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#articles-2026-open-source').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="debashish_ghosal-nobody-writes-epitaphs">
+  <div class="aotd-rank">Pick #3</div>
+  <a class="aotd-title" href="https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9" target="_blank" rel="noopener">
+    Nobody Writes Epitaphs Anymore
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">2 min read</span>
+    <span class="aotd-badge">18 reactions</span>
+  </div>
+  <p class="aotd-summary">Every commit message used to be an epitaph.  A small stone over a change that mattered to somebody....</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23debashish_ghosal-nobody-writes-epitaphs&summary=Today%27s%20read%20@%20%22Nobody%20Writes%20Epitaphs%20Anymore%22%3A%20Every%20commit%20message%20used%20to%20be%20an%20epitaph.%20%20A%20small%20stone%20over%20a%20change%20that%20mattered%20to%20somebody...."
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Nobody%20Writes%20Epitaphs%20Anymore%22%3A%20Every%20commit%20message%20used%20to%20be%20an%20epitaph.%20%20A%20small%20stone%20over%20a%20change%20that%20mattered%20to%20somebody....&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23debashish_ghosal-nobody-writes-epitaphs"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Nobody%20Writes%20Epitaphs%20Anymore%22%3A%20Every%20commit%20message%20used%20to%20be%20an%20epitaph.%20%20A%20small%20stone%20over%20a%20change%20that%20mattered%20to%20somebody....%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-28/%23debashish_ghosal-nobody-writes-epitaphs"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-28/#debashish_ghosal-nobody-writes-epitaphs').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-footer" markdown="1">
-Auto-generated by Article-of-the-Day.bot on 27-Dec-2026 at 11:37 IST &nbsp;·&nbsp;
+Auto-generated by Article-of-the-Day.bot on 28-Dec-2026 at 12:32 IST &nbsp;·&nbsp;
 [View archive →](archive.md)
 </div>
 
