@@ -9,6 +9,7 @@ description: All the historical top pick articles of the day
 
 <div class="aotd-card" markdown="1">
   <div class="aotd-pill-nav" markdown="1">
+[30 Dec](2026-12-30.md){ .aotd-pill }
 [29 Dec](2026-12-29.md){ .aotd-pill }
 [28 Dec](2026-12-28.md){ .aotd-pill }
 [27 Dec](2026-12-27.md){ .aotd-pill }
