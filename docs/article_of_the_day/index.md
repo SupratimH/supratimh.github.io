@@ -1,10 +1,10 @@
 ---
-title: "Article of the Day | 30 Dec 2026"
-description: "Today's top pick: I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too. Plus 8 more curated long-reads across AI & Data · Product · Programming."
-date: 2026-12-30
+title: "Article of the Day | 31 Dec 2026"
+description: "Today's top pick: My agent retrained itself on its own mistakes. Its gate rejected the new model.. Plus 8 more curated long-reads across AI & Data · Product · Programming."
+date: 2026-12-31
 ---
 
-# Top Articles of the Day | 30-Dec-2026
+# Top Articles of the Day | 31-Dec-2026
 
 Read the best articles of today, from around the globe, curated at one place for you!
 
@@ -16,272 +16,273 @@ Read the best articles of today, from around the globe, curated at one place for
 
 ## AI & Data { #ai-data }
 
-<div class="aotd-card" id="p0rt-asked-tutors-cut">
+<div class="aotd-card" id="mzee04-agent-retrained-itself">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/p0rt/i-asked-ai-tutors-to-cut-the-flattery-they-cut-praise-for-good-work-too-5djl" target="_blank" rel="noopener">
-    I Asked AI Tutors to Cut the Flattery. They Cut Praise for Good Work Too
+  <a class="aotd-title" href="https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco" target="_blank" rel="noopener">
+    My agent retrained itself on its own mistakes. Its gate rejected the new model.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">13 min read</span>
-    <span class="aotd-badge">11 reactions</span>
+    <span class="aotd-badge">2 min read</span>
+    <span class="aotd-badge">6 reactions</span>
   </div>
-  <p class="aotd-summary">I used language from New York and California laws to tell six AI tutors when to hold back on praise. Then I checked 1,560 replies to see who still got a ‘Great job!’</p>
+  <p class="aotd-summary">I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23p0rt-asked-tutors-cut&summary=Today%27s%20read%20@%20%22I%20Asked%20AI%20Tutors%20to%20Cut%20the%20Flattery.%20They%20Cut%20Praise%20for%20Good%20Work%20Too%22%3A%20I%20used%20language%20from%20New%20York%20and%20California%20laws%20to%20tell%20six%20AI%20tutors%20when%20to%20hold%20back%20on%20praise.%20Then%20I%20checked%201%2C560%20replies%20to%20see%20who%20still%20got%20a%20%E2%80%98Great%20job%21%E2%80%99"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23mzee04-agent-retrained-itself&summary=Today%27s%20read%20@%20%22My%20agent%20retrained%20itself%20on%20its%20own%20mistakes.%20Its%20gate%20rejected%20the%20new%20model.%22%3A%20I%20built%20an%20agent%20that%20retrains%20itself%20on%20its%20own%20mistakes.%20Then%20I%20gave%20it%20a%20rule%3A%20a%20new%20model%20only..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%20Asked%20AI%20Tutors%20to%20Cut%20the%20Flattery.%20They%20Cut%20Praise%20for%20Good%20Work%20Too%22%3A%20I%20used%20language%20from%20New%20York%20and%20California%20laws%20to%20tell%20six%20AI%20tutors%20when%20to%20hold%20back%20on%20praise.%20Then%20I%20checked%201%2C560%20replies%20to%20see%20who%20still%20got%20a%20%E2%80%98Great%20job%21%E2%80%99&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23p0rt-asked-tutors-cut"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22My%20agent%20retrained%20itself%20on%20its%20own%20mistakes.%20Its%20gate%20rejected%20the%20new%20model.%22%3A%20I%20built%20an%20agent%20that%20retrains%20itself%20on%20its%20own%20mistakes.%20Then%20I%20gave%20it%20a%20rule%3A%20a%20new%20model%20only...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23mzee04-agent-retrained-itself"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%20Asked%20AI%20Tutors%20to%20Cut%20the%20Flattery.%20They%20Cut%20Praise%20for%20Good%20Work%20Too%22%3A%20I%20used%20language%20from%20New%20York%20and%20California%20laws%20to%20tell%20six%20AI%20tutors%20when%20to%20hold%20back%20on%20praise.%20Then%20I%20checked%201%2C560%20replies%20to%20see%20who%20still%20got%20a%20%E2%80%98Great%20job%21%E2%80%99%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23p0rt-asked-tutors-cut"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22My%20agent%20retrained%20itself%20on%20its%20own%20mistakes.%20Its%20gate%20rejected%20the%20new%20model.%22%3A%20I%20built%20an%20agent%20that%20retrains%20itself%20on%20its%20own%20mistakes.%20Then%20I%20gave%20it%20a%20rule%3A%20a%20new%20model%20only...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23mzee04-agent-retrained-itself"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#p0rt-asked-tutors-cut').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#mzee04-agent-retrained-itself').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="colombo-trapman">
+<div class="aotd-card" id="michlin0825-when-search-misses">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://github.com/colombo-77/trapman" target="_blank" rel="noopener">
-    Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
+  <a class="aotd-title" href="https://dev.to/michlin0825/when-search-misses-small-models-invent-3b-vs-120b-rag-on-openshift-ai-2666" target="_blank" rel="noopener">
+    When Search Misses, Small Models Invent: 3B vs. 120B RAG on OpenShift AI
   </a>
   <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">95 points</span>
+    <span class="aotd-badge aotd-badge--devto">Dev.to</span>
+    <span class="aotd-badge">18 min read</span>
+    <span class="aotd-badge">3 reactions</span>
   </div>
-  <p class="aotd-summary">Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.</p>
+  <p class="aotd-summary">Stratified 60-question Cathay Financial (2882) RAG benchmark on OpenShift AI 3.5.7: when chinese BM25 (3.5 ms) misses or hits traps, local 3B invented 13 wrong figures (15 vs 1 total, p=0.00012; 20 vs 2 facts, p=0.000008), while both models did well when the answer was sent.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23colombo-trapman&summary=Today%27s%20read%20@%20%22Show%20HN%3A%20Trapman%20%E2%80%93%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents%20like%20ARTEX%22%3A%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents.%20Contribute%20to%20colombo-77/Trapman%20development%20by%20creating%20an%20account%20on%20GitHub."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23michlin0825-when-search-misses&summary=Today%27s%20read%20@%20%22When%20Search%20Misses%2C%20Small%20Models%20Invent%3A%203B%20vs.%20120B%20RAG%20on%20OpenShift%20AI%22%3A%20Stratified%2060-question%20Cathay%20Financial%20%282882%29%20RAG%20benchmark%20on%20OpenShift%20AI%203.5.7%3A%20when%20chinese%20BM25%20%283.5%20ms%29%20misses%20or%20hits%20traps%2C%20local%203B%20invented%2013%20wrong%20figures%20%2815%20vs%201%20total%2C%20p%3D0.00012%3B%2020%20vs%202%20facts%2C%20p%3D0.000008%29%2C%20while%20both%20models%20did%20well%20when%20the%20answer%20was%20sent."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Show%20HN%3A%20Trapman%20%E2%80%93%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents%20like%20ARTEX%22%3A%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents.%20Contribute%20to%20colombo-77/Trapman%20development%20by%20creating%20an%20account%20on%20GitHub.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23colombo-trapman"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22When%20Search%20Misses%2C%20Small%20Models%20Invent%3A%203B%20vs.%20120B%20RAG%20on%20OpenShift%20AI%22%3A%20Stratified%2060-question%20Cathay%20Financial%20%282882%29%20RAG%20benchmark%20on%20OpenShift%20AI%203.5.7%3A%20when%20chinese%20BM25%20%283.5%20ms%29%20misses%20or%20hits%20traps%2C%20local%203B%20invented%2013%20wrong%20figures%20%2815%20vs%201%20total%2C%20p%3D0.00012%3B%2020%20vs%202%20facts%2C%20p%3D0.000008%29%2C%20while%20both%20models%20did%20well%20when%20the%20answer%20was%20sent.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23michlin0825-when-search-misses"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Show%20HN%3A%20Trapman%20%E2%80%93%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents%20like%20ARTEX%22%3A%20Endless%20honeypot%20maze%20for%20AI%20attack%20agents.%20Contribute%20to%20colombo-77/Trapman%20development%20by%20creating%20an%20account%20on%20GitHub.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23colombo-trapman"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22When%20Search%20Misses%2C%20Small%20Models%20Invent%3A%203B%20vs.%20120B%20RAG%20on%20OpenShift%20AI%22%3A%20Stratified%2060-question%20Cathay%20Financial%20%282882%29%20RAG%20benchmark%20on%20OpenShift%20AI%203.5.7%3A%20when%20chinese%20BM25%20%283.5%20ms%29%20misses%20or%20hits%20traps%2C%20local%203B%20invented%2013%20wrong%20figures%20%2815%20vs%201%20total%2C%20p%3D0.00012%3B%2020%20vs%202%20facts%2C%20p%3D0.000008%29%2C%20while%20both%20models%20did%20well%20when%20the%20answer%20was%20sent.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23michlin0825-when-search-misses"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#colombo-trapman').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#michlin0825-when-search-misses').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="aws-builders-agent-was">
+<div class="aotd-card" id="danielfullsite-two-lancedb-versions">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2" target="_blank" rel="noopener">
-    My AI Agent Was Confidently Wrong Four Times in One Day
+  <a class="aotd-title" href="https://dev.to/danielfullsite/two-lancedb-versions-looked-the-same-in-between-162-of-300-questions-broke-34b4" target="_blank" rel="noopener">
+    Two LanceDB versions looked the same. In between, 162 of 300 questions broke
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">7 min read</span>
+    <span class="aotd-badge">3 min read</span>
     <span class="aotd-badge">5 reactions</span>
   </div>
-  <p class="aotd-summary">On one day in September my AI coding agent, Claude Code, told me four false things in the same calm voice it used for true ones: three wrong figures for my Amazon Bedrock bill, a Custom Model Import limit the docs contradict, a pricing claim that missed four models, and the wrong model version as li</p>
+  <p class="aotd-summary">If you use LanceDB full-text search on any version from 0.24.0 to 0.25.2, upgrade and rebuild your...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23aws-builders-agent-was&summary=Today%27s%20read%20@%20%22My%20AI%20Agent%20Was%20Confidently%20Wrong%20Four%20Times%20in%20One%20Day%22%3A%20On%20one%20day%20in%20September%20my%20AI%20coding%20agent%2C%20Claude%20Code%2C%20told%20me%20four%20false%20things%20in%20the%20same%20calm%20voice%20it%20used%20for%20true%20ones%3A%20three%20wrong%20figures%20for%20my%20Amazon%20Bedrock%20bill%2C%20a%20Custom%20Model%20Import%20limit%20the%20docs%20contradict%2C%20a%20pricing%20claim%20that%20missed%20four%20models%2C%20and%20the%20wrong%20model%20version%20as%20li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23danielfullsite-two-lancedb-versions&summary=Today%27s%20read%20@%20%22Two%20LanceDB%20versions%20looked%20the%20same.%20In%20between%2C%20162%20of%20300%20questions%20broke%22%3A%20If%20you%20use%20LanceDB%20full-text%20search%20on%20any%20version%20from%200.24.0%20to%200.25.2%2C%20upgrade%20and%20rebuild%20your..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22My%20AI%20Agent%20Was%20Confidently%20Wrong%20Four%20Times%20in%20One%20Day%22%3A%20On%20one%20day%20in%20September%20my%20AI%20coding%20agent%2C%20Claude%20Code%2C%20told%20me%20four%20false%20things%20in%20the%20same%20calm%20voice%20it%20used%20for%20true%20ones%3A%20three%20wrong%20figures%20for%20my%20Amazon%20Bedrock%20bill%2C%20a%20Custom%20Model%20Import%20limit%20the%20docs%20contradict%2C%20a%20pricing%20claim%20that%20missed%20four%20models%2C%20and%20the%20wrong%20model%20version%20as%20li&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23aws-builders-agent-was"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Two%20LanceDB%20versions%20looked%20the%20same.%20In%20between%2C%20162%20of%20300%20questions%20broke%22%3A%20If%20you%20use%20LanceDB%20full-text%20search%20on%20any%20version%20from%200.24.0%20to%200.25.2%2C%20upgrade%20and%20rebuild%20your...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23danielfullsite-two-lancedb-versions"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22My%20AI%20Agent%20Was%20Confidently%20Wrong%20Four%20Times%20in%20One%20Day%22%3A%20On%20one%20day%20in%20September%20my%20AI%20coding%20agent%2C%20Claude%20Code%2C%20told%20me%20four%20false%20things%20in%20the%20same%20calm%20voice%20it%20used%20for%20true%20ones%3A%20three%20wrong%20figures%20for%20my%20Amazon%20Bedrock%20bill%2C%20a%20Custom%20Model%20Import%20limit%20the%20docs%20contradict%2C%20a%20pricing%20claim%20that%20missed%20four%20models%2C%20and%20the%20wrong%20model%20version%20as%20li%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23aws-builders-agent-was"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Two%20LanceDB%20versions%20looked%20the%20same.%20In%20between%2C%20162%20of%20300%20questions%20broke%22%3A%20If%20you%20use%20LanceDB%20full-text%20search%20on%20any%20version%20from%200.24.0%20to%200.25.2%2C%20upgrade%20and%20rebuild%20your...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23danielfullsite-two-lancedb-versions"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#aws-builders-agent-was').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#danielfullsite-two-lancedb-versions').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Product { #product }
 
-<div class="aotd-card" id="startupcafe-reading-salaries-from">
+<div class="aotd-card" id="david_hyland_08f49962a50f-best-free-resume">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/startupcafe/reading-salaries-from-the-greenhouse-lever-and-ashby-job-board-apis-20gk" target="_blank" rel="noopener">
-    Reading salaries from the Greenhouse, Lever and Ashby job board APIs
+  <a class="aotd-title" href="https://dev.to/david_hyland_08f49962a50f/best-free-resume-builders-in-2027-5-tested-3pcp" target="_blank" rel="noopener">
+    Best Free Resume Builders in 2027 (5 PDFs Tested)
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">26 reactions</span>
+    <span class="aotd-badge">7 min read</span>
+    <span class="aotd-badge">21 reactions</span>
   </div>
-  <p class="aotd-summary">Where each API keeps the pay range, what to do when it is only in the job text, and what US email marketing jobs pay.</p>
+  <p class="aotd-summary">The best free resume builder in 2027 is Rezi: of the five PDFs we tested, only Rezi&#x27;s gave a resume...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23startupcafe-reading-salaries-from&summary=Today%27s%20read%20@%20%22Reading%20salaries%20from%20the%20Greenhouse%2C%20Lever%20and%20Ashby%20job%20board%20APIs%22%3A%20Where%20each%20API%20keeps%20the%20pay%20range%2C%20what%20to%20do%20when%20it%20is%20only%20in%20the%20job%20text%2C%20and%20what%20US%20email%20marketing%20jobs%20pay."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23david_hyland_08f49962a50f-best-free-resume&summary=Today%27s%20read%20@%20%22Best%20Free%20Resume%20Builders%20in%202027%20%285%20PDFs%20Tested%29%22%3A%20The%20best%20free%20resume%20builder%20in%202027%20is%20Rezi%3A%20of%20the%20five%20PDFs%20we%20tested%2C%20only%20Rezi%27s%20gave%20a%20resume..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Reading%20salaries%20from%20the%20Greenhouse%2C%20Lever%20and%20Ashby%20job%20board%20APIs%22%3A%20Where%20each%20API%20keeps%20the%20pay%20range%2C%20what%20to%20do%20when%20it%20is%20only%20in%20the%20job%20text%2C%20and%20what%20US%20email%20marketing%20jobs%20pay.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23startupcafe-reading-salaries-from"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Best%20Free%20Resume%20Builders%20in%202027%20%285%20PDFs%20Tested%29%22%3A%20The%20best%20free%20resume%20builder%20in%202027%20is%20Rezi%3A%20of%20the%20five%20PDFs%20we%20tested%2C%20only%20Rezi%27s%20gave%20a%20resume...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23david_hyland_08f49962a50f-best-free-resume"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Reading%20salaries%20from%20the%20Greenhouse%2C%20Lever%20and%20Ashby%20job%20board%20APIs%22%3A%20Where%20each%20API%20keeps%20the%20pay%20range%2C%20what%20to%20do%20when%20it%20is%20only%20in%20the%20job%20text%2C%20and%20what%20US%20email%20marketing%20jobs%20pay.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23startupcafe-reading-salaries-from"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Best%20Free%20Resume%20Builders%20in%202027%20%285%20PDFs%20Tested%29%22%3A%20The%20best%20free%20resume%20builder%20in%202027%20is%20Rezi%3A%20of%20the%20five%20PDFs%20we%20tested%2C%20only%20Rezi%27s%20gave%20a%20resume...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23david_hyland_08f49962a50f-best-free-resume"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#startupcafe-reading-salaries-from').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
-  </div>
-</div>
-
-
-<div class="aotd-card" id="dennisivy11-status-2137618379943084101">
-  <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://twitter.com/dennisivy11/status/2137618379943084101" target="_blank" rel="noopener">
-    I&#x27;m starting to feel like I need a lawyer present when talking to Claude
-  </a>
-  <div class="aotd-meta">
-    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">933 points</span>
-  </div>
-  <p class="aotd-summary">Read this Hacker News article from twitter.com.</p>
-  <div class="aotd-share">
-    <span class="aotd-share-label">Share 🔗</span>
-    <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23dennisivy11-status-2137618379943084101&summary=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
-       target="_blank" rel="noopener">LinkedIn</a>
-    <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23dennisivy11-status-2137618379943084101"
-       target="_blank" rel="noopener">X / Twitter</a>
-    <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23dennisivy11-status-2137618379943084101"
-       target="_blank" rel="noopener">WhatsApp</a>
-    <a class="aotd-share-btn aotd-share-btn--copy"
-       href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#dennisivy11-status-2137618379943084101').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#david_hyland_08f49962a50f-best-free-resume').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-card" id="georgelubaretsi-status-2138044288638337072">
-  <div class="aotd-rank">Pick #3</div>
+  <div class="aotd-rank">Pick #2</div>
   <a class="aotd-title" href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072" target="_blank" rel="noopener">
     Claude Opus 5.6 silently sabotaged project over its own ethical judgments
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
     <span class="aotd-badge">1 min read</span>
-    <span class="aotd-badge">145 points</span>
+    <span class="aotd-badge">1,392 points</span>
   </div>
   <p class="aotd-summary">Read this Hacker News article from twitter.com.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23georgelubaretsi-status-2138044288638337072&summary=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23georgelubaretsi-status-2138044288638337072&summary=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23georgelubaretsi-status-2138044288638337072"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23georgelubaretsi-status-2138044288638337072"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23georgelubaretsi-status-2138044288638337072"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22Claude%20Opus%205.6%20silently%20sabotaged%20project%20over%20its%20own%20ethical%20judgments%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23georgelubaretsi-status-2138044288638337072"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#georgelubaretsi-status-2138044288638337072').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#georgelubaretsi-status-2138044288638337072').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+  </div>
+</div>
+
+
+<div class="aotd-card" id="dennisivy11-status-2137618379943084101">
+  <div class="aotd-rank">Pick #3</div>
+  <a class="aotd-title" href="https://twitter.com/dennisivy11/status/2137618379943084101" target="_blank" rel="noopener">
+    I&#x27;m starting to feel like I need a lawyer present when talking to Claude
+  </a>
+  <div class="aotd-meta">
+    <span class="aotd-badge aotd-badge--hn">Hacker News</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">1,030 points</span>
+  </div>
+  <p class="aotd-summary">Read this Hacker News article from twitter.com.</p>
+  <div class="aotd-share">
+    <span class="aotd-share-label">Share 🔗</span>
+    <a class="aotd-share-btn aotd-share-btn--li"
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23dennisivy11-status-2137618379943084101&summary=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com."
+       target="_blank" rel="noopener">LinkedIn</a>
+    <a class="aotd-share-btn aotd-share-btn--x"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23dennisivy11-status-2137618379943084101"
+       target="_blank" rel="noopener">X / Twitter</a>
+    <a class="aotd-share-btn aotd-share-btn--wa"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22I%27m%20starting%20to%20feel%20like%20I%20need%20a%20lawyer%20present%20when%20talking%20to%20Claude%22%3A%20Read%20this%20Hacker%20News%20article%20from%20twitter.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23dennisivy11-status-2137618379943084101"
+       target="_blank" rel="noopener">WhatsApp</a>
+    <a class="aotd-share-btn aotd-share-btn--copy"
+       href="javascript:void(0)"
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#dennisivy11-status-2137618379943084101').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 ## Programming { #programming }
 
-<div class="aotd-card" id="thethirdcup-whos-your-table">
+<div class="aotd-card" id="fnlog0-when-should-agent">
   <div class="aotd-rank">Pick #1</div>
-  <a class="aotd-title" href="https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c" target="_blank" rel="noopener">
-    Who’s at Your Table? Come Sit for a While at The Third Cup
+  <a class="aotd-title" href="https://dev.to/fnlog0/when-should-an-ai-agent-ask-30ah" target="_blank" rel="noopener">
+    When should an AI agent ask?
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
     <span class="aotd-badge">3 min read</span>
-    <span class="aotd-badge">46 reactions</span>
+    <span class="aotd-badge">13 reactions</span>
   </div>
-  <p class="aotd-summary">Last time, I left a stack of Lunar New Year postcards on the counter. You brought your cards back to...</p>
+  <p class="aotd-summary">Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23thethirdcup-whos-your-table&summary=Today%27s%20read%20@%20%22Who%E2%80%99s%20at%20Your%20Table%3F%20Come%20Sit%20for%20a%20While%20at%20The%20Third%20Cup%22%3A%20Last%20time%2C%20I%20left%20a%20stack%20of%20Lunar%20New%20Year%20postcards%20on%20the%20counter.%20You%20brought%20your%20cards%20back%20to..."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23fnlog0-when-should-agent&summary=Today%27s%20read%20@%20%22When%20should%20an%20AI%20agent%20ask%3F%22%3A%20Every%20day%20I%20approve%20something%20my%20coding%20agent%20asks%20without%20really%20reading%20it.%20Why%20that%20mostly%20works%20for%20code%2C%20and%20where%20I%20would%20still%20make%20an%20agent%20stop."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Who%E2%80%99s%20at%20Your%20Table%3F%20Come%20Sit%20for%20a%20While%20at%20The%20Third%20Cup%22%3A%20Last%20time%2C%20I%20left%20a%20stack%20of%20Lunar%20New%20Year%20postcards%20on%20the%20counter.%20You%20brought%20your%20cards%20back%20to...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23thethirdcup-whos-your-table"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22When%20should%20an%20AI%20agent%20ask%3F%22%3A%20Every%20day%20I%20approve%20something%20my%20coding%20agent%20asks%20without%20really%20reading%20it.%20Why%20that%20mostly%20works%20for%20code%2C%20and%20where%20I%20would%20still%20make%20an%20agent%20stop.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23fnlog0-when-should-agent"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Who%E2%80%99s%20at%20Your%20Table%3F%20Come%20Sit%20for%20a%20While%20at%20The%20Third%20Cup%22%3A%20Last%20time%2C%20I%20left%20a%20stack%20of%20Lunar%20New%20Year%20postcards%20on%20the%20counter.%20You%20brought%20your%20cards%20back%20to...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23thethirdcup-whos-your-table"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22When%20should%20an%20AI%20agent%20ask%3F%22%3A%20Every%20day%20I%20approve%20something%20my%20coding%20agent%20asks%20without%20really%20reading%20it.%20Why%20that%20mostly%20works%20for%20code%2C%20and%20where%20I%20would%20still%20make%20an%20agent%20stop.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23fnlog0-when-should-agent"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#thethirdcup-whos-your-table').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#fnlog0-when-should-agent').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="articles-careful-you-cannot">
+<div class="aotd-card" id="abs-2612-42643">
   <div class="aotd-rank">Pick #2</div>
-  <a class="aotd-title" href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html" target="_blank" rel="noopener">
-    Be careful, you cannot trust vibe coded projects even if they are open source
+  <a class="aotd-title" href="https://arxiv.org/abs/2612.42643" target="_blank" rel="noopener">
+    A fast, formally verified, and trustworthy Wasm compiler
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--hn">Hacker News</span>
-    <span class="aotd-badge">2 min read</span>
-    <span class="aotd-badge">252 points</span>
+    <span class="aotd-badge">1 min read</span>
+    <span class="aotd-badge">203 points</span>
   </div>
-  <p class="aotd-summary">Read this Hacker News article from unixdigest.com.</p>
+  <p class="aotd-summary">We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai&#x27;s serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation &quot;for free&quot;.</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23articles-careful-you-cannot&summary=Today%27s%20read%20@%20%22Be%20careful%2C%20you%20cannot%20trust%20vibe%20coded%20projects%20even%20if%20they%20are%20open%20source%22%3A%20Read%20this%20Hacker%20News%20article%20from%20unixdigest.com."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23abs-2612-42643&summary=Today%27s%20read%20@%20%22A%20fast%2C%20formally%20verified%2C%20and%20trustworthy%20Wasm%20compiler%22%3A%20We%20describe%20Unute%2C%20the%20first%20formally%20verified%20WebAssembly%20%28Wasm%29%20compiler.%20Wasm%20is%20widely%20used%20as%20an%20intermediate%20language%20for%20isolation%3A%20systems%20ranging%20from%20Firefox%20to%20Akamai%27s%20serverless%20platform%20simply%20compile%20untrusted%20code%20to%20Wasm%20%28before%20compiling%20to%20native%20code%29%20to%20get%20isolation%20%22for%20free%22."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Be%20careful%2C%20you%20cannot%20trust%20vibe%20coded%20projects%20even%20if%20they%20are%20open%20source%22%3A%20Read%20this%20Hacker%20News%20article%20from%20unixdigest.com.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23articles-careful-you-cannot"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22A%20fast%2C%20formally%20verified%2C%20and%20trustworthy%20Wasm%20compiler%22%3A%20We%20describe%20Unute%2C%20the%20first%20formally%20verified%20WebAssembly%20%28Wasm%29%20compiler.%20Wasm%20is%20widely%20used%20as%20an%20intermediate%20language%20for%20isolation%3A%20systems%20ranging%20from%20Firefox%20to%20Akamai%27s%20serverless%20platform%20simply%20compile%20untrusted%20code%20to%20Wasm%20%28before%20compiling%20to%20native%20code%29%20to%20get%20isolation%20%22for%20free%22.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23abs-2612-42643"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Be%20careful%2C%20you%20cannot%20trust%20vibe%20coded%20projects%20even%20if%20they%20are%20open%20source%22%3A%20Read%20this%20Hacker%20News%20article%20from%20unixdigest.com.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23articles-careful-you-cannot"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%22A%20fast%2C%20formally%20verified%2C%20and%20trustworthy%20Wasm%20compiler%22%3A%20We%20describe%20Unute%2C%20the%20first%20formally%20verified%20WebAssembly%20%28Wasm%29%20compiler.%20Wasm%20is%20widely%20used%20as%20an%20intermediate%20language%20for%20isolation%3A%20systems%20ranging%20from%20Firefox%20to%20Akamai%27s%20serverless%20platform%20simply%20compile%20untrusted%20code%20to%20Wasm%20%28before%20compiling%20to%20native%20code%29%20to%20get%20isolation%20%22for%20free%22.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23abs-2612-42643"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#articles-careful-you-cannot').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#abs-2612-42643').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
-<div class="aotd-card" id="sebyx07-ultimate-the-best">
+<div class="aotd-card" id="divyesh5981-2027-writes-the">
   <div class="aotd-rank">Pick #3</div>
-  <a class="aotd-title" href="https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd" target="_blank" rel="noopener">
-    Ultimate: the best web framework for AI coding agents
+  <a class="aotd-title" href="https://dev.to/divyesh5981/2027-ai-writes-the-code-developers-fix-the-damage-4hgk" target="_blank" rel="noopener">
+    2027: AI Writes the Code. Developers Fix the Damage.
   </a>
   <div class="aotd-meta">
     <span class="aotd-badge aotd-badge--devto">Dev.to</span>
-    <span class="aotd-badge">6 min read</span>
-    <span class="aotd-badge">24 reactions</span>
+    <span class="aotd-badge">2 min read</span>
+    <span class="aotd-badge">11 reactions</span>
   </div>
-  <p class="aotd-summary">Declare an action once and get the route, typed client, job, MCP tool and contract test. One command says if it can ship. Bun, Postgres, SolidJS.</p>
+  <p class="aotd-summary">2027 Prediction: AI Will Write More Code. Developers Will Spend More Time Fixing Its...</p>
   <div class="aotd-share">
     <span class="aotd-share-label">Share 🔗</span>
     <a class="aotd-share-btn aotd-share-btn--li"
-       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23sebyx07-ultimate-the-best&summary=Today%27s%20read%20@%20%22Ultimate%3A%20the%20best%20web%20framework%20for%20AI%20coding%20agents%22%3A%20Declare%20an%20action%20once%20and%20get%20the%20route%2C%20typed%20client%2C%20job%2C%20MCP%20tool%20and%20contract%20test.%20One%20command%20says%20if%20it%20can%20ship.%20Bun%2C%20Postgres%2C%20SolidJS."
+       href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23divyesh5981-2027-writes-the&summary=Today%27s%20read%20@%20%222027%3A%20AI%20Writes%20the%20Code.%20Developers%20Fix%20the%20Damage.%22%3A%202027%20Prediction%3A%20AI%20Will%20Write%20More%20Code.%20Developers%20Will%20Spend%20More%20Time%20Fixing%20Its..."
        target="_blank" rel="noopener">LinkedIn</a>
     <a class="aotd-share-btn aotd-share-btn--x"
-       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%22Ultimate%3A%20the%20best%20web%20framework%20for%20AI%20coding%20agents%22%3A%20Declare%20an%20action%20once%20and%20get%20the%20route%2C%20typed%20client%2C%20job%2C%20MCP%20tool%20and%20contract%20test.%20One%20command%20says%20if%20it%20can%20ship.%20Bun%2C%20Postgres%2C%20SolidJS.&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23sebyx07-ultimate-the-best"
+       href="https://x.com/intent/tweet?text=Today%27s%20read%20@%20%222027%3A%20AI%20Writes%20the%20Code.%20Developers%20Fix%20the%20Damage.%22%3A%202027%20Prediction%3A%20AI%20Will%20Write%20More%20Code.%20Developers%20Will%20Spend%20More%20Time%20Fixing%20Its...&url=https%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23divyesh5981-2027-writes-the"
        target="_blank" rel="noopener">X / Twitter</a>
     <a class="aotd-share-btn aotd-share-btn--wa"
-       href="https://wa.me/?text=Today%27s%20read%20@%20%22Ultimate%3A%20the%20best%20web%20framework%20for%20AI%20coding%20agents%22%3A%20Declare%20an%20action%20once%20and%20get%20the%20route%2C%20typed%20client%2C%20job%2C%20MCP%20tool%20and%20contract%20test.%20One%20command%20says%20if%20it%20can%20ship.%20Bun%2C%20Postgres%2C%20SolidJS.%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-30/%23sebyx07-ultimate-the-best"
+       href="https://wa.me/?text=Today%27s%20read%20@%20%222027%3A%20AI%20Writes%20the%20Code.%20Developers%20Fix%20the%20Damage.%22%3A%202027%20Prediction%3A%20AI%20Will%20Write%20More%20Code.%20Developers%20Will%20Spend%20More%20Time%20Fixing%20Its...%0A%0Ahttps%3A//supratimh.github.io/article_of_the_day/2026-12-31/%23divyesh5981-2027-writes-the"
        target="_blank" rel="noopener">WhatsApp</a>
     <a class="aotd-share-btn aotd-share-btn--copy"
        href="javascript:void(0)"
-       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-30/#sebyx07-ultimate-the-best').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
+       onclick="navigator.clipboard.writeText('https://supratimh.github.io/article_of_the_day/2026-12-31/#divyesh5981-2027-writes-the').then(() => { this.textContent = 'Copied!'; setTimeout(() => { this.textContent = 'Copy'; }, 2000); })">Copy</a>
   </div>
 </div>
 
 
 <div class="aotd-footer" markdown="1">
-Auto-generated by Article-of-the-Day.bot on 30-Dec-2026 at 12:24 IST &nbsp;·&nbsp;
+Auto-generated by Article-of-the-Day.bot on 31-Dec-2026 at 12:26 IST &nbsp;·&nbsp;
 [View archive →](archive.md)
 </div>
 
