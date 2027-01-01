@@ -5,6 +5,14 @@ description: All the historical top pick articles of the day
 
 # Archive
 
+## January 2027 { #january-2027 }
+
+<div class="aotd-card" markdown="1">
+  <div class="aotd-pill-nav" markdown="1">
+[01 Jan](2027-01-01.md){ .aotd-pill }
+  </div>
+</div>
+
 ## December 2026 { #december-2026 }
 
 <div class="aotd-card" markdown="1">
